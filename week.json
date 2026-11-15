@@ -4,58 +4,93 @@
     "tasks": [
       {
         "title": "Apply for Jobs",
-        "items": [
+		"items": [
             {
-              "id": "mon-job-1",
-              "name": "Find and add job search sources for the UAE",
+              "id": "mon-portal-1",
+              "name": "Evaluate ArbeitAgentur",
               "completed": false
             },
             {
-              "id": "mon-job-2",
-              "name": "Find and add job search sources for Saudi Arabia and other relevant Gulf markets",
+              "id": "mon-portal-2",
+              "name": "Evaluate Berlin Startup Jobs",
               "completed": false
             },
             {
-              "id": "mon-job-3",
-              "name": "Add the 13 target markets as entries in the existing Job Portals table: USA, Germany, Switzerland, Norway, Netherlands, Luxembourg, Ireland, Denmark, Sweden, Austria, Belgium, Saudi Arabia and UAE",
+              "id": "mon-portal-3",
+              "name": "Evaluate Ceeve",
               "completed": false
             },
             {
-              "id": "mon-job-4",
-              "name": "Add salary fields to the Job Portals table: role, seniority, currency, annual gross range, estimated monthly net range, source, date checked and hiring-from-Germany notes",
+              "id": "mon-portal-4",
+              "name": "Evaluate EU Remote Jobs",
               "completed": false
             },
-          {
-            "id": "mon-job-5",
-            "name": "Apply for jobs",
-            "completed": false
-          }
-        ]
+            {
+              "id": "mon-portal-5",
+              "name": "Evaluate EU-Startups Job Board",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-6",
+              "name": "Evaluate GermanTechJobs",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-7",
+              "name": "Evaluate Indeed",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-8",
+              "name": "Evaluate LinkedIn",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-9",
+              "name": "Evaluate StepStone",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-10",
+              "name": "Evaluate WeAreDevelopers",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-11",
+              "name": "Evaluate Welcome to the Jungle",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-12",
+              "name": "Evaluate Y Combinator — Work at a Startup",
+              "completed": false
+            }
+          ]
       },
       {
         "title": "Lectures",
         "items": [
-   {
-          "id": "mon-jvm-1",
-          "name": "Understand JVM architecture: Class Loader, Runtime Data Areas, Execution Engine, and how Java bytecode is executed.",
+        {
+          "id": "mon-jvm-5",
+          "name": "Understand the class loading lifecycle: Loading, Linking (Verification, Preparation, Resolution), and Initialization.",
           "completed": false
         },
         {
-          "id": "mon-jvm-2",
-          "name": "Understand JVM memory areas: Heap, Stack, Metaspace, Program Counter Register, and Native Method Stack.",
+          "id": "mon-jvm-6",
+          "name": "Understand the differences between Bootstrap, Platform, and Application ClassLoaders, including parent delegation.",
           "completed": false
         },
         {
-          "id": "mon-jvm-3",
-          "name": "Understand the difference between stack and heap memory, including object allocation, local variables, references, and method calls.",
+          "id": "mon-jvm-7",
+          "name": "Understand class initialization triggers, static fields, static blocks, and the order in which parent and child classes are initialized.",
           "completed": false
         },
         {
-          "id": "mon-jvm-4",
-          "name": "Write a Java example demonstrating object references, stack frames, and shared heap objects. Explain what happens in memory during execution.",
+          "id": "mon-jvm-8",
+          "name": "Create a Java example demonstrating static initialization order, class loading, and parent-child class initialization. Observe the output and explain it.",
           "completed": false
         }
-        ]
+      ]
       },
       {
         "title": "Coding Task",
@@ -68,16 +103,21 @@
         ]
       },
       {
-        "title": "Smart apply",
+        "title": "DiscoverDE",
         "items": [
           {
             "id": "mon-smart-apply-1",
-            "name": "Page for explaining netto, brutto and salary taxes",
+            "name": "Update privacy policy of the app",
+            "completed": false
+          },
+		  {
+            "id": "mon-smart-apply-2",
+            "name": "Get new api code",
             "completed": false
           },
           {
-            "id": "mon-smart-apply-2",
-            "name": "Mother part of companies",
+            "id": "mon-smart-apply-3",
+            "name": "Fix the issues inside of google play",
             "completed": false
           }
         ]
@@ -87,17 +127,12 @@
         "items": [
           {
             "id": "mon-travel-1",
-            "name": "Fix a dev environment",
+            "name": "Test the app",
             "completed": false
           },
           {
             "id": "mon-travel-2",
-            "name": "Run it through and create description for the Claude",
-            "completed": false
-          },
-          {
-            "id": "mon-travel-3",
-            "name": "Test the Claude Code",
+            "name": "Think about storing the api key away from phone",
             "completed": false
           }
         ]
@@ -119,20 +154,40 @@
       },
       {
         "title": "Family Reunion",
+		"items": [
+            {
+              "id": "mon-family-1",
+              "name": "Create an LinkedIn message template for HR and recruiters",
+              "completed": false
+            },
+            {
+              "id": "mon-family-2",
+              "name": "Create an email template for hospitals and clinics",
+              "completed": false
+            },
+            {
+              "id": "mon-family-3",
+              "name": "Prepare a short professional candidate introduction",
+              "completed": false
+            },
+            {
+              "id": "mon-family-4",
+              "name": "Complete information for the first 5 clinics",
+              "completed": false
+            },
+            {
+              "id": "mon-family-5",
+              "name": "Verify CV and website links before sending applications",
+              "completed": false
+            }
+          ]
+      },
+	 {
+        "title": "Acting Courses",
         "items": [
           {
-            "id": "mon-family-1",
-            "name": "Create a new version of the website using Claude",
-            "completed": false
-          },
-          {
-            "id": "mon-family-2",
-            "name": "Submit a request to delete an old GitHub account",
-            "completed": false
-          },
-          {
-            "id": "mon-family-3",
-            "name": "Check the website: information, contact details, how it looks on a phone",
+            "id": "mon-acting-1",
+            "name": "Go through script 5-10 times",
             "completed": false
           }
         ]
@@ -153,6 +208,21 @@
           {
             "id": "tue-acting-2",
             "name": "Go through script 5-10 times",
+            "completed": false
+          },
+		  {
+            "id": "tue-acting-3",
+            "name": "What is showreel?",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-4",
+            "name": "Create temporal acting website",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-5",
+            "name": "Create content planning and everything",
             "completed": false
           }
         ]
@@ -189,43 +259,73 @@
     "tasks": [
       {
         "title": "Apply for Jobs",
-        "items": [
-  {
-              "id": "wed-job-1",
-              "name": "Research annual gross salary ranges for Java Backend and Java Full-stack developers (Middle–Senior) in Germany, Switzerland, Norway, Netherlands and Luxembourg",
+		"items": [
+            {
+              "id": "wed-portal-1",
+              "name": "Evaluate DutchStartup.ai",
               "completed": false
             },
             {
-              "id": "wed-job-2",
-              "name": "Research annual gross salary ranges for Java Backend and Java Full-stack developers (Middle–Senior) in Ireland, Denmark, Sweden, Austria and Belgium",
+              "id": "wed-portal-2",
+              "name": "Evaluate ICTerGezocht",
               "completed": false
             },
             {
-              "id": "wed-job-3",
-              "name": "Research annual gross salary ranges for Java Backend and Java Full-stack developers (Middle–Senior) in the USA",
+              "id": "wed-portal-3",
+              "name": "Evaluate ictjob.lu",
               "completed": false
             },
             {
-              "id": "wed-job-4",
-              "name": "Check which target markets allow an employer to hire a developer who continues living in Germany (local payroll, EOR or contractor arrangement)",
+              "id": "wed-portal-4",
+              "name": "Evaluate Jobs.lu",
               "completed": false
             },
             {
-              "id": "wed-job-5",
-              "name": "Record sources, date checked and confidence level; flag missing or unreliable salary data instead of guessing",
+              "id": "wed-portal-5",
+              "name": "Evaluate Moovijob",
               "completed": false
             },
-          {
-            "id": "wed-job-6",
-            "name": "Apply for jobs",
-            "completed": false
-          }
-        ]
+            {
+              "id": "wed-portal-6",
+              "name": "Evaluate EURES",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-7",
+              "name": "Evaluate Magnet.me",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-8",
+              "name": "Evaluate Matcha",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-9",
+              "name": "Evaluate Tech Jobs Radar",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-10",
+              "name": "Evaluate Freelapp",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-11",
+              "name": "Evaluate Interex",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-12",
+              "name": "Evaluate Silicon Luxembourg",
+              "completed": false
+            }
+          ]
       },
       {
         "title": "Lectures",
         "items": [
-   {
+		{
           "id": "wed-jvm-1",
           "name": "Understand garbage collection, object reachability, GC roots, and how the JVM determines whether an object can be collected.",
           "completed": false
@@ -258,21 +358,21 @@
         ]
       },
 	  {
-        "title": "Travel Games",
+        "title": "Game Engine",
         "items": [
           {
-            "id": "wed-travel-1",
-            "name": "Create a list of first 3 games",
+            "id": "wed-games-1",
+            "name": "Think about an idea of addictive game",
             "completed": false
           },
           {
-            "id": "wed-travel-2",
-            "name": "Write down a list for that",
+            "id": "wed-games-2",
+            "name": "Research on GPT, Claude and Perplexity",
             "completed": false
           },
           {
-            "id": "wed-travel-3",
-            "name": "Claude generate a code for that",
+            "id": "wed-games-3",
+            "name": "Write down top 3 ideas",
             "completed": false
           }
 		  
@@ -283,12 +383,17 @@
         "items": [
           {
             "id": "wed-travel-1",
-            "name": "Add ads",
+            "name": "Get your guide integration",
             "completed": false
           },
           {
             "id": "wed-travel-2",
-            "name": "Push to play store",
+            "name": "Add it to policy",
+            "completed": false
+          },
+		  {
+            "id": "wed-travel-3",
+            "name": "Travel Pack page",
             "completed": false
           }
         ]
@@ -310,23 +415,33 @@
       },
       {
         "title": "Family Reunion",
-        "items": [
-          {
-            "id": "wed-family-1",
-            "name": "Research listed clinics",
-            "completed": false
-          },
-          {
-            "id": "wed-family-2",
-            "name": "Find 5 additional clinics",
-            "completed": false
-          },
-          {
-            "id": "wed-family-3",
-            "name": "Clean up your LinkedIn profile by removing errors and outdated information",
-            "completed": false
-          }
-        ]
+		"items": [
+            {
+              "id": "wed-family-1",
+              "name": "Complete information for 5 additional clinics",
+              "completed": false
+            },
+            {
+              "id": "wed-family-2",
+              "name": "Find official websites and email addresses",
+              "completed": false
+            },
+            {
+              "id": "wed-family-3",
+              "name": "Find HR specialists and medical department managers on LinkedIn",
+              "completed": false
+            },
+            {
+              "id": "wed-family-4",
+              "name": "Check for endocrinologist and internal medicine vacancies",
+              "completed": false
+            },
+            {
+              "id": "wed-family-5",
+              "name": "Prioritize clinics based on mother's work preferences",
+              "completed": false
+            }
+          ]
       }
     ]
   },
@@ -338,17 +453,17 @@
         "items": [
           {
             "id": "thu-acting-1",
-            "name": "What is showreel?",
+            "name": "Prepare content for video 1",
             "completed": false
           },
           {
             "id": "thu-acting-2",
-            "name": "Create temporal acting website",
+            "name": "Prepare background for video 1",
             "completed": false
           },
           {
             "id": "thu-acting-3",
-            "name": "Create content planning and everything",
+            "name": "Do small shooting for video 1",
             "completed": false
           }
         ]
@@ -385,38 +500,69 @@
     "tasks": [
       {
         "title": "Apply for Jobs",
-        "items": [
+			"items": [
             {
-              "id": "fri-job-1",
-              "name": "Research annual gross salary ranges for Java Backend and Java Full-stack developers (Middle–Senior) in Saudi Arabia and the UAE",
+              "id": "fri-portal-1",
+              "name": "Evaluate AHK Saudi Arabien / GESALO Job Portal",
               "completed": false
             },
             {
-              "id": "fri-job-2",
-              "name": "Estimate monthly net income, separating relocation scenarios from remote employment while living in Germany",
+              "id": "fri-portal-2",
+              "name": "Evaluate ApplyWork",
               "completed": false
             },
             {
-              "id": "fri-job-3",
-              "name": "Compare employment options from Germany with employers in the USA, EU and Gulf (local employment, EOR, cross-border hiring or contractor)",
+              "id": "fri-portal-3",
+              "name": "Evaluate Arc — Saudi Arabia Remote Jobs",
               "completed": false
             },
             {
-              "id": "fri-job-4",
-              "name": "Compare compensation packages: guaranteed base salary, bonus, equity, pension, vacation and relocation support",
+              "id": "fri-portal-4",
+              "name": "Evaluate Bayt",
               "completed": false
             },
             {
-              "id": "fri-job-5",
-              "name": "Create a preliminary ranking of the five most promising target markets based on net income, hiring feasibility and working conditions",
+              "id": "fri-portal-5",
+              "name": "Evaluate Careers.sa",
               "completed": false
             },
             {
-              "id": "fri-job-6",
-              "name": "Record data gaps and define markets or compensation details requiring deeper research next week",
+              "id": "fri-portal-6",
+              "name": "Evaluate Dev Global Jobs — Saudi Arabia",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-7",
+              "name": "Evaluate Gulf Dev Jobs",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-8",
+              "name": "Evaluate GulfTalent",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-9",
+              "name": "Evaluate Naukrigulf",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-10",
+              "name": "Evaluate Relomote — Saudi Arabia",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-11",
+              "name": "Evaluate RemoteDXB",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-12",
+              "name": "Evaluate UAEITJOBS",
               "completed": false
             }
           ]
+
       },
       {
         "title": "Lectures",
@@ -480,23 +626,33 @@
       },
       {
         "title": "Family Reunion",
-        "items": [
-          {
-            "id": "fri-family-1",
-            "name": "Collect specialties and HR contacts",
-            "completed": false
-          },
-          {
-            "id": "fri-family-2",
-            "name": "Find endocrinologist and GP openings",
-            "completed": false
-          },
-          {
-            "id": "fri-family-3",
-            "name": "Send github request to fetch the email",
-            "completed": false
-          }
-        ]
+		"items": [
+            {
+              "id": "fri-family-1",
+              "name": "Complete information for 5 additional clinics",
+              "completed": false
+            },
+            {
+              "id": "fri-family-2",
+              "name": "Select 5 priority employers from the clinic database",
+              "completed": false
+            },
+            {
+              "id": "fri-family-3",
+              "name": "Send at least 3 personalized emails to hospitals",
+              "completed": false
+            },
+            {
+              "id": "fri-family-4",
+              "name": "Send at least 2 personalized LinkedIn messages to HR or recruiters",
+              "completed": false
+            },
+            {
+              "id": "fri-family-5",
+              "name": "Record employer outreach dates and statuses",
+              "completed": false
+            }
+          ]
       }
     ]
   },
@@ -532,11 +688,6 @@
         "title": "Coding Task",
         "items": [
           {
-            "id": "sat-code-1",
-            "name": "Travel Wizard define features",
-            "completed": false
-          },
-          {
             "id": "sat-code-2",
             "name": "Complete leftovers",
             "completed": false
@@ -560,45 +711,40 @@
       },
       {
         "title": "Family Reunion",
-        "items": [
-          {
-            "id": "sat-family-1",
-            "name": "Check websites",
-            "completed": false
-          },
-          {
-            "id": "sat-family-2",
-            "name": "Clean LinkedIn and profiles",
-            "completed": false
-          },
-          {
-            "id": "sat-family-3",
-            "name": "Verify contact information and mobile usability",
-            "completed": false
-          },
-          {
-            "id": "sat-family-4",
-            "name": "Complete leftovers",
-            "completed": false
-          }
-        ]
+		"items": [
+            {
+              "id": "sat-family-1",
+              "name": "Check replies from hospitals and LinkedIn contacts",
+              "completed": false
+            },
+            {
+              "id": "sat-family-2",
+              "name": "Complete unfinished tasks from the week",
+              "completed": false
+            },
+            {
+              "id": "sat-family-3",
+              "name": "Find 5 additional clinics or relevant HR contacts if all tasks are completed",
+              "completed": false
+            }
+         ]
       },
       {
         "title": "Acting",
         "items": [
           {
             "id": "sat-acting-1",
-            "name": "Learn first 10 replies from session",
+            "name": "Shoot video 1",
             "completed": false
           },
           {
             "id": "sat-acting-2",
-            "name": "Prepare second YouTube video",
+            "name": "Upload to youtube",
             "completed": false
           },
           {
             "id": "sat-acting-3",
-            "name": "Complete leftovers",
+            "name": "Check out the comments",
             "completed": false
           }
         ]
@@ -628,12 +774,12 @@
         "items": [
           {
             "id": "sun-house-1",
-            "name": "Vacuum cleaning",
+            "name": "Apply the lights to the balcony",
             "completed": false
           },
           {
             "id": "sun-house-2",
-            "name": "Clean the bathroom",
+            "name": "Buy bookshelf",
             "completed": false
           }
         ]
