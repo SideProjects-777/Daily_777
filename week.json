@@ -5,64 +5,59 @@
       {
         "title": "Apply for Jobs",
 		"items": [
+			{
+              "id": "mon-job-1",
+              "name": "Search LinkedIn for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
+              "completed": false
+            },
+			{
+              "id": "mon-secondary-1",
+              "name": "Check Indeed for new relevant Java Backend and Full-stack vacancies",
+              "completed": false
+            },
             {
+              "id": "mon-secondary-2",
+              "name": "Check EU Remote Jobs for new Europe-accessible vacancies",
+              "completed": false
+            },
+            {
+              "id": "mon-secondary-3",
+              "name": "Check Y Combinator — Work at a Startup for relevant European and US opportunities that accept applicants based in Germany",
+              "completed": false
+            },
+			{
               "id": "mon-portal-1",
-              "name": "Evaluate ArbeitAgentur",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-2",
-              "name": "Evaluate Berlin Startup Jobs",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-3",
               "name": "Evaluate Ceeve",
               "completed": false
             },
             {
-              "id": "mon-portal-4",
-              "name": "Evaluate EU Remote Jobs",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-5",
+              "id": "mon-portal-2",
               "name": "Evaluate EU-Startups Job Board",
               "completed": false
             },
             {
-              "id": "mon-portal-6",
+              "id": "mon-portal-3",
               "name": "Evaluate GermanTechJobs",
               "completed": false
             },
             {
-              "id": "mon-portal-7",
-              "name": "Evaluate Indeed",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-8",
-              "name": "Evaluate LinkedIn",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-9",
-              "name": "Evaluate StepStone",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-10",
-              "name": "Evaluate WeAreDevelopers",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-11",
+              "id": "mon-portal-4",
               "name": "Evaluate Welcome to the Jungle",
               "completed": false
+            }
+          ]
+      },
+	  {
+          "title": "CV Localization",
+          "items": [
+            {
+              "id": "mon-cv-1",
+              "name": "Online CV website into German: https://device999.github.io/CV/",
+              "completed": false
             },
             {
-              "id": "mon-portal-12",
-              "name": "Evaluate Y Combinator — Work at a Startup",
+              "id": "mon-cv-2",
+              "name": "Translate and adapt the CV PDF into German: https://device999.github.io/CV/assets/files/CV.pdf",
               "completed": false
             }
           ]
@@ -71,23 +66,8 @@
         "title": "Lectures",
         "items": [
         {
-          "id": "mon-jvm-5",
-          "name": "Understand the class loading lifecycle: Loading, Linking (Verification, Preparation, Resolution), and Initialization.",
-          "completed": false
-        },
-        {
-          "id": "mon-jvm-6",
-          "name": "Understand the differences between Bootstrap, Platform, and Application ClassLoaders, including parent delegation.",
-          "completed": false
-        },
-        {
-          "id": "mon-jvm-7",
-          "name": "Understand class initialization triggers, static fields, static blocks, and the order in which parent and child classes are initialized.",
-          "completed": false
-        },
-        {
-          "id": "mon-jvm-8",
-          "name": "Create a Java example demonstrating static initialization order, class loading, and parent-child class initialization. Observe the output and explain it.",
+          "id": "mon-udm-1",
+          "name": "Listen to 1 hour lecture",
           "completed": false
         }
       ]
@@ -97,7 +77,27 @@
         "items": [
           {
             "id": "mon-code-1",
-            "name": "LeetCode",
+            "name": "DP -> Knapsack",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "SmartApply",
+        "items": [
+          {
+            "id": "mon-smart-apply-1",
+            "name": "Add into job portals new category doctors",
+            "completed": false
+          },
+		  {
+            "id": "mon-smart-apply-2",
+            "name": "Add into applications new doctors",
+            "completed": false
+          },
+          {
+            "id": "mon-smart-apply-3",
+            "name": "Rejected offers should not be shown more than 1 week",
             "completed": false
           }
         ]
@@ -106,33 +106,18 @@
         "title": "DiscoverDE",
         "items": [
           {
-            "id": "mon-smart-apply-1",
-            "name": "Update privacy policy of the app",
+            "id": "mon-de-1",
+            "name": "Fetch from Claude",
             "completed": false
           },
 		  {
-            "id": "mon-smart-apply-2",
-            "name": "Get new api code",
+            "id": "mon-de-2",
+            "name": "Fix all the bugs",
             "completed": false
           },
           {
-            "id": "mon-smart-apply-3",
-            "name": "Fix the issues inside of google play",
-            "completed": false
-          }
-        ]
-      },
-	   {
-        "title": "Travel Wizard",
-        "items": [
-          {
-            "id": "mon-travel-1",
-            "name": "Test the app",
-            "completed": false
-          },
-          {
-            "id": "mon-travel-2",
-            "name": "Think about storing the api key away from phone",
+            "id": "mon-de-3",
+            "name": "Prepare for new release",
             "completed": false
           }
         ]
@@ -143,11 +128,6 @@
           {
             "id": "mon-sport-1",
             "name": "Heavy training",
-            "completed": false
-          },
-          {
-            "id": "mon-sport-2",
-            "name": "Stairs 30 minutes",
             "completed": false
           }
         ]
@@ -200,16 +180,6 @@
       {
         "title": "Acting Courses",
         "items": [
-          {
-            "id": "tue-acting-1",
-            "name": "Background music part",
-            "completed": false
-          },
-          {
-            "id": "tue-acting-2",
-            "name": "Go through script 5-10 times",
-            "completed": false
-          },
 		  {
             "id": "tue-acting-3",
             "name": "What is showreel?",
@@ -223,6 +193,16 @@
           {
             "id": "tue-acting-5",
             "name": "Create content planning and everything",
+            "completed": false
+          },
+		  {
+            "id": "tue-acting-1",
+            "name": "Background music part",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-2",
+            "name": "Go through script 5-10 times",
             "completed": false
           }
         ]
@@ -261,63 +241,43 @@
         "title": "Apply for Jobs",
 		"items": [
             {
-              "id": "wed-portal-1",
-              "name": "Evaluate DutchStartup.ai",
+              "id": "wed-job-1",
+              "name": "Search ArbeitAgentur for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
+              "completed": false
+            },
+			{
+              "id": "wed-secondary-1",
+              "name": "Check Berlin Startup Jobs for relevant new vacancies",
               "completed": false
             },
             {
-              "id": "wed-portal-2",
+              "id": "wed-secondary-2",
+              "name": "Check DutchStartup.ai for new Java and Full-stack vacancies",
+              "completed": false
+            },
+            {
+              "id": "wed-secondary-3",
+              "name": "Check WeAreDevelopers for relevant Europe-based vacancies; skip roles with unsuitable location restrictions",
+              "completed": false
+            },
+			{
+              "id": "wed-portal-1",
               "name": "Evaluate ICTerGezocht",
               "completed": false
             },
             {
-              "id": "wed-portal-3",
+              "id": "wed-portal-2",
               "name": "Evaluate ictjob.lu",
               "completed": false
             },
             {
-              "id": "wed-portal-4",
+              "id": "wed-portal-3",
               "name": "Evaluate Jobs.lu",
               "completed": false
             },
             {
-              "id": "wed-portal-5",
-              "name": "Evaluate Moovijob",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-6",
+              "id": "wed-portal-4",
               "name": "Evaluate EURES",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-7",
-              "name": "Evaluate Magnet.me",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-8",
-              "name": "Evaluate Matcha",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-9",
-              "name": "Evaluate Tech Jobs Radar",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-10",
-              "name": "Evaluate Freelapp",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-11",
-              "name": "Evaluate Interex",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-12",
-              "name": "Evaluate Silicon Luxembourg",
               "completed": false
             }
           ]
@@ -326,23 +286,8 @@
         "title": "Lectures",
         "items": [
 		{
-          "id": "wed-jvm-1",
-          "name": "Understand garbage collection, object reachability, GC roots, and how the JVM determines whether an object can be collected.",
-          "completed": false
-        },
-        {
-          "id": "wed-jvm-2",
-          "name": "Understand strong, soft, weak, and phantom references, including practical use cases.",
-          "completed": false
-        },
-        {
-          "id": "wed-jvm-3",
-          "name": "Understand common memory leak scenarios in Java, including static collections, listeners, caches, and unclosed resources.",
-          "completed": false
-        },
-        {
-          "id": "wed-jvm-4",
-          "name": "Create a small Java example that produces a memory leak. Identify the cause and fix it.",
+          "id": "wed-udm-1",
+          "name": "Listen to 1 hour lecture",
           "completed": false
         }
         ]
@@ -352,47 +297,31 @@
         "items": [
           {
             "id": "wed-code-1",
-            "name": "LeetCode",
+            "name": "DP -> Coin change",
             "completed": false
           }
         ]
       },
 	  {
-        "title": "Game Engine",
-        "items": [
-          {
-            "id": "wed-games-1",
-            "name": "Think about an idea of addictive game",
-            "completed": false
-          },
-          {
-            "id": "wed-games-2",
-            "name": "Research on GPT, Claude and Perplexity",
-            "completed": false
-          },
-          {
-            "id": "wed-games-3",
-            "name": "Write down top 3 ideas",
-            "completed": false
-          }
-		  
-        ]
-      },
-	  	   {
         "title": "Travel Wizard",
         "items": [
           {
             "id": "wed-travel-1",
-            "name": "Get your guide integration",
+            "name": "Get your guide integration website",
             "completed": false
           },
           {
             "id": "wed-travel-2",
-            "name": "Add it to policy",
+            "name": "Integrate into code",
             "completed": false
           },
 		  {
             "id": "wed-travel-3",
+            "name": "Sort out the codes",
+            "completed": false
+          },
+		  {
+            "id": "wed-travel-4",
             "name": "Travel Pack page",
             "completed": false
           }
@@ -405,10 +334,15 @@
             "id": "wed-sport-1",
             "name": "Heavy training",
             "completed": false
-          },
+          }
+        ]
+      },
+	{
+        "title": "Acting Courses",
+        "items": [
           {
-            "id": "wed-sport-2",
-            "name": "Stairs 30 minutes",
+            "id": "wed-acting-1",
+            "name": "Go through script 5-10 times",
             "completed": false
           }
         ]
@@ -485,11 +419,6 @@
             "id": "thu-sport-1",
             "name": "Boxing",
             "completed": false
-          },
-          {
-            "id": "thu-sport-2",
-            "name": "Stairs 30 minutes",
-            "completed": false
           }
         ]
       }
@@ -502,63 +431,38 @@
         "title": "Apply for Jobs",
 			"items": [
             {
+              "id": "fri-job-1",
+              "name": "Search StepStone for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
+              "completed": false
+            },
+			{
+              "id": "fri-secondary-1",
+              "name": "Check Moovijob for new relevant Luxembourg vacancies",
+              "completed": false
+            },
+            {
+              "id": "fri-secondary-2",
+              "name": "Check Freelapp for suitable Java or Backend assignments; verify that the contract model is acceptable",
+              "completed": false
+            },
+			{
               "id": "fri-portal-1",
-              "name": "Evaluate AHK Saudi Arabien / GESALO Job Portal",
+              "name": "Evaluate Magnet.me",
               "completed": false
             },
             {
               "id": "fri-portal-2",
-              "name": "Evaluate ApplyWork",
+              "name": "Evaluate Matcha",
               "completed": false
             },
             {
               "id": "fri-portal-3",
-              "name": "Evaluate Arc — Saudi Arabia Remote Jobs",
+              "name": "Evaluate Tech Jobs Radar",
               "completed": false
             },
             {
               "id": "fri-portal-4",
-              "name": "Evaluate Bayt",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-5",
-              "name": "Evaluate Careers.sa",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-6",
-              "name": "Evaluate Dev Global Jobs — Saudi Arabia",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-7",
-              "name": "Evaluate Gulf Dev Jobs",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-8",
-              "name": "Evaluate GulfTalent",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-9",
-              "name": "Evaluate Naukrigulf",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-10",
-              "name": "Evaluate Relomote — Saudi Arabia",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-11",
-              "name": "Evaluate RemoteDXB",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-12",
-              "name": "Evaluate UAEITJOBS",
+              "name": "Evaluate Interex",
               "completed": false
             }
           ]
@@ -568,23 +472,8 @@
         "title": "Lectures",
         "items": [
         {
-          "id": "fri-jvm-1",
-          "name": "Understand the generational garbage collection model: Young Generation, Old Generation, Minor GC, and Major/Full GC.",
-          "completed": false
-        },
-        {
-          "id": "fri-jvm-2",
-          "name": "Compare Serial GC, Parallel GC, G1 GC, and ZGC. Understand their main differences and typical use cases.",
-          "completed": false
-        },
-        {
-          "id": "fri-jvm-3",
-          "name": "Learn basic JVM memory configuration options, including -Xms, -Xmx, and how to inspect JVM memory usage.",
-          "completed": false
-        },
-        {
-          "id": "fri-jvm-4",
-          "name": "Run a Java application with JVM memory options, observe memory usage, and explain what happens when the heap approaches its maximum size.",
+          "id": "fri-udm-1",
+          "name": "Listen to lecture",
           "completed": false
         }
         ]
@@ -594,17 +483,7 @@
         "items": [
           {
             "id": "fri-code-1",
-            "name": "LeetCode",
-            "completed": false
-          }
-        ]
-      },
-      {
-        "title": "Next Week",
-        "items": [
-          {
-            "id": "fri-next-week-1",
-            "name": "Research about next week coding project",
+            "name": "Maps -> Two-sum style problems",
             "completed": false
           }
         ]
@@ -615,11 +494,6 @@
           {
             "id": "fri-sport-1",
             "name": "Heavy training",
-            "completed": false
-          },
-          {
-            "id": "fri-sport-2",
-            "name": "Stairs 30 minutes",
             "completed": false
           }
         ]
@@ -663,22 +537,7 @@
         "title": "Lectures",
         "items": [
           {
-            "id": "sat-lec-1",
-            "name": "Implement copy(List<? super T>, List<? extends T>)",
-            "completed": false
-          },
-          {
-            "id": "sat-lec-2",
-            "name": "Run multi-thread counter experiments",
-            "completed": false
-          },
-          {
-            "id": "sat-lec-3",
-            "name": "Test boundary conditions and thread counts",
-            "completed": false
-          },
-          {
-            "id": "sat-lec-4",
+            "id": "sat-lect-1",
             "name": "Complete leftovers",
             "completed": false
           }
@@ -688,7 +547,7 @@
         "title": "Coding Task",
         "items": [
           {
-            "id": "sat-code-2",
+            "id": "sat-code-1",
             "name": "Complete leftovers",
             "completed": false
           }
@@ -697,11 +556,6 @@
       {
         "title": "Sports",
         "items": [
-          {
-            "id": "sat-sport-1",
-            "name": "Go to the gym",
-            "completed": false
-          },
           {
             "id": "sat-sport-2",
             "name": "Complete leftovers",
@@ -713,18 +567,8 @@
         "title": "Family Reunion",
 		"items": [
             {
-              "id": "sat-family-1",
-              "name": "Check replies from hospitals and LinkedIn contacts",
-              "completed": false
-            },
-            {
               "id": "sat-family-2",
               "name": "Complete unfinished tasks from the week",
-              "completed": false
-            },
-            {
-              "id": "sat-family-3",
-              "name": "Find 5 additional clinics or relevant HR contacts if all tasks are completed",
               "completed": false
             }
          ]
@@ -775,11 +619,6 @@
           {
             "id": "sun-house-1",
             "name": "Apply the lights to the balcony",
-            "completed": false
-          },
-          {
-            "id": "sun-house-2",
-            "name": "Buy bookshelf",
             "completed": false
           }
         ]
