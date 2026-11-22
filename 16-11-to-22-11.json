@@ -1,0 +1,799 @@
+[
+  {
+    "day": "Monday",
+    "tasks": [
+      {
+        "title": "Apply for Jobs",
+		"items": [
+            {
+              "id": "mon-portal-1",
+              "name": "Evaluate ArbeitAgentur",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-2",
+              "name": "Evaluate Berlin Startup Jobs",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-3",
+              "name": "Evaluate Ceeve",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-4",
+              "name": "Evaluate EU Remote Jobs",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-5",
+              "name": "Evaluate EU-Startups Job Board",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-6",
+              "name": "Evaluate GermanTechJobs",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-7",
+              "name": "Evaluate Indeed",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-8",
+              "name": "Evaluate LinkedIn",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-9",
+              "name": "Evaluate StepStone",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-10",
+              "name": "Evaluate WeAreDevelopers",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-11",
+              "name": "Evaluate Welcome to the Jungle",
+              "completed": false
+            },
+            {
+              "id": "mon-portal-12",
+              "name": "Evaluate Y Combinator — Work at a Startup",
+              "completed": true
+            }
+          ]
+      },
+      {
+        "title": "Lectures",
+        "items": [
+        {
+          "id": "mon-jvm-5",
+          "name": "Understand the class loading lifecycle: Loading, Linking (Verification, Preparation, Resolution), and Initialization.",
+          "completed": false
+        },
+        {
+          "id": "mon-jvm-6",
+          "name": "Understand the differences between Bootstrap, Platform, and Application ClassLoaders, including parent delegation.",
+          "completed": false
+        },
+        {
+          "id": "mon-jvm-7",
+          "name": "Understand class initialization triggers, static fields, static blocks, and the order in which parent and child classes are initialized.",
+          "completed": false
+        },
+        {
+          "id": "mon-jvm-8",
+          "name": "Create a Java example demonstrating static initialization order, class loading, and parent-child class initialization. Observe the output and explain it.",
+          "completed": false
+        }
+      ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "mon-code-1",
+            "name": "LeetCode",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "DiscoverDE",
+        "items": [
+          {
+            "id": "mon-smart-apply-1",
+            "name": "Update privacy policy of the app",
+            "completed": true
+          },
+		  {
+            "id": "mon-smart-apply-2",
+            "name": "Get new api code",
+            "completed": true
+          },
+          {
+            "id": "mon-smart-apply-3",
+            "name": "Fix the issues inside of google play",
+            "completed": true
+          }
+        ]
+      },
+	   {
+        "title": "Travel Wizard",
+        "items": [
+          {
+            "id": "mon-travel-1",
+            "name": "Test the app",
+            "completed": true
+          },
+          {
+            "id": "mon-travel-2",
+            "name": "Think about storing the api key away from phone",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "mon-sport-1",
+            "name": "Heavy training",
+            "completed": true
+          },
+          {
+            "id": "mon-sport-2",
+            "name": "Stairs 30 minutes",
+            "completed": true
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+            {
+              "id": "mon-family-1",
+              "name": "Create an LinkedIn message template for HR and recruiters",
+              "completed": true
+            },
+            {
+              "id": "mon-family-2",
+              "name": "Create an email template for hospitals and clinics",
+              "completed": true
+            },
+            {
+              "id": "mon-family-3",
+              "name": "Prepare a short professional candidate introduction",
+              "completed": true
+            },
+            {
+              "id": "mon-family-4",
+              "name": "Complete information for the first 5 clinics",
+              "completed": true
+            },
+            {
+              "id": "mon-family-5",
+              "name": "Verify CV and website links before sending applications",
+              "completed": true
+            }
+          ]
+      },
+	 {
+        "title": "Acting Courses",
+        "items": [
+          {
+            "id": "mon-acting-1",
+            "name": "Go through script 5-10 times",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "tasks": [
+      {
+        "title": "Acting Courses",
+        "items": [
+          {
+            "id": "tue-acting-1",
+            "name": "Background music part",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-2",
+            "name": "Go through script 5-10 times",
+            "completed": false
+          },
+		  {
+            "id": "tue-acting-3",
+            "name": "What is showreel?",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-4",
+            "name": "Create temporal acting website",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-5",
+            "name": "Create content planning and everything",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Apply for Jobs",
+        "items": [
+          {
+            "id": "tue-job-1",
+            "name": "Find 3 suitable projects in Berlin and save requirements, deadlines and contacts",
+            "completed": true
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "tue-sport-1",
+            "name": "Boxing",
+            "completed": false
+          },
+          {
+            "id": "tue-sport-2",
+            "name": "Stairs 30 minutes",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "tasks": [
+      {
+        "title": "Apply for Jobs",
+		"items": [
+            {
+              "id": "wed-portal-1",
+              "name": "Evaluate DutchStartup.ai",
+              "completed": true
+            },
+            {
+              "id": "wed-portal-2",
+              "name": "Evaluate ICTerGezocht",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-3",
+              "name": "Evaluate ictjob.lu",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-4",
+              "name": "Evaluate Jobs.lu",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-5",
+              "name": "Evaluate Moovijob",
+              "completed": true
+            },
+            {
+              "id": "wed-portal-6",
+              "name": "Evaluate EURES",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-7",
+              "name": "Evaluate Magnet.me",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-8",
+              "name": "Evaluate Matcha",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-9",
+              "name": "Evaluate Tech Jobs Radar",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-10",
+              "name": "Evaluate Freelapp",
+              "completed": true
+            },
+            {
+              "id": "wed-portal-11",
+              "name": "Evaluate Interex",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-12",
+              "name": "Evaluate Silicon Luxembourg",
+              "completed": false
+            }
+          ]
+      },
+      {
+        "title": "Lectures",
+        "items": [
+		{
+          "id": "wed-jvm-1",
+          "name": "Understand garbage collection, object reachability, GC roots, and how the JVM determines whether an object can be collected.",
+          "completed": false
+        },
+        {
+          "id": "wed-jvm-2",
+          "name": "Understand strong, soft, weak, and phantom references, including practical use cases.",
+          "completed": false
+        },
+        {
+          "id": "wed-jvm-3",
+          "name": "Understand common memory leak scenarios in Java, including static collections, listeners, caches, and unclosed resources.",
+          "completed": false
+        },
+        {
+          "id": "wed-jvm-4",
+          "name": "Create a small Java example that produces a memory leak. Identify the cause and fix it.",
+          "completed": false
+        }
+        ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "wed-code-1",
+            "name": "LeetCode",
+            "completed": false
+          }
+        ]
+      },
+	  {
+        "title": "Game Engine",
+        "items": [
+          {
+            "id": "wed-games-1",
+            "name": "Think about an idea of addictive game",
+            "completed": false
+          },
+          {
+            "id": "wed-games-2",
+            "name": "Research on GPT, Claude and Perplexity",
+            "completed": false
+          },
+          {
+            "id": "wed-games-3",
+            "name": "Write down top 3 ideas",
+            "completed": false
+          }
+		  
+        ]
+      },
+	  	   {
+        "title": "Travel Wizard",
+        "items": [
+          {
+            "id": "wed-travel-1",
+            "name": "Get your guide integration",
+            "completed": false
+          },
+          {
+            "id": "wed-travel-2",
+            "name": "Add it to policy",
+            "completed": true
+          },
+		  {
+            "id": "wed-travel-3",
+            "name": "Travel Pack page",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "wed-sport-1",
+            "name": "Heavy training",
+            "completed": false
+          },
+          {
+            "id": "wed-sport-2",
+            "name": "Stairs 30 minutes",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+            {
+              "id": "wed-family-1",
+              "name": "Complete information for 5 additional clinics",
+              "completed": true
+            },
+            {
+              "id": "wed-family-2",
+              "name": "Find official websites and email addresses",
+              "completed": true
+            },
+            {
+              "id": "wed-family-3",
+              "name": "Find HR specialists and medical department managers on LinkedIn",
+              "completed": true
+            },
+            {
+              "id": "wed-family-4",
+              "name": "Check for endocrinologist and internal medicine vacancies",
+              "completed": true
+            },
+            {
+              "id": "wed-family-5",
+              "name": "Prioritize clinics based on mother's work preferences",
+              "completed": false
+            }
+          ]
+      }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "tasks": [
+      {
+        "title": "Acting Courses",
+        "items": [
+          {
+            "id": "thu-acting-1",
+            "name": "Prepare content for video 1",
+            "completed": false
+          },
+          {
+            "id": "thu-acting-2",
+            "name": "Prepare background for video 1",
+            "completed": false
+          },
+          {
+            "id": "thu-acting-3",
+            "name": "Do small shooting for video 1",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Apply for Jobs",
+        "items": [
+          {
+            "id": "thu-job-1",
+            "name": "Find 3 suitable projects in Berlin",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "thu-sport-1",
+            "name": "Boxing",
+            "completed": false
+          },
+          {
+            "id": "thu-sport-2",
+            "name": "Stairs 30 minutes",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Friday",
+    "tasks": [
+      {
+        "title": "Apply for Jobs",
+			"items": [
+            {
+              "id": "fri-portal-1",
+              "name": "Evaluate AHK Saudi Arabien / GESALO Job Portal",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-2",
+              "name": "Evaluate ApplyWork",
+              "completed": true
+            },
+            {
+              "id": "fri-portal-3",
+              "name": "Evaluate Arc — Saudi Arabia Remote Jobs",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-4",
+              "name": "Evaluate Bayt",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-5",
+              "name": "Evaluate Careers.sa",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-6",
+              "name": "Evaluate Dev Global Jobs — Saudi Arabia",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-7",
+              "name": "Evaluate Gulf Dev Jobs",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-8",
+              "name": "Evaluate GulfTalent",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-9",
+              "name": "Evaluate Naukrigulf",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-10",
+              "name": "Evaluate Relomote — Saudi Arabia",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-11",
+              "name": "Evaluate RemoteDXB",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-12",
+              "name": "Evaluate UAEITJOBS",
+              "completed": false
+            }
+          ]
+
+      },
+      {
+        "title": "Lectures",
+        "items": [
+        {
+          "id": "fri-jvm-1",
+          "name": "Understand the generational garbage collection model: Young Generation, Old Generation, Minor GC, and Major/Full GC.",
+          "completed": false
+        },
+        {
+          "id": "fri-jvm-2",
+          "name": "Compare Serial GC, Parallel GC, G1 GC, and ZGC. Understand their main differences and typical use cases.",
+          "completed": false
+        },
+        {
+          "id": "fri-jvm-3",
+          "name": "Learn basic JVM memory configuration options, including -Xms, -Xmx, and how to inspect JVM memory usage.",
+          "completed": false
+        },
+        {
+          "id": "fri-jvm-4",
+          "name": "Run a Java application with JVM memory options, observe memory usage, and explain what happens when the heap approaches its maximum size.",
+          "completed": false
+        }
+        ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "fri-code-1",
+            "name": "LeetCode",
+            "completed": true
+          }
+        ]
+      },
+      {
+        "title": "Next Week",
+        "items": [
+          {
+            "id": "fri-next-week-1",
+            "name": "Research about next week coding project",
+            "completed": true
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "fri-sport-1",
+            "name": "Heavy training",
+            "completed": true
+          },
+          {
+            "id": "fri-sport-2",
+            "name": "Stairs 30 minutes",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+            {
+              "id": "fri-family-1",
+              "name": "Complete information for 5 additional clinics",
+              "completed": true
+            },
+            {
+              "id": "fri-family-2",
+              "name": "Select 5 priority employers from the clinic database",
+              "completed": true
+            },
+            {
+              "id": "fri-family-3",
+              "name": "Send at least 3 personalized emails to hospitals",
+              "completed": true
+            },
+            {
+              "id": "fri-family-4",
+              "name": "Send at least 2 personalized LinkedIn messages to HR or recruiters",
+              "completed": true
+            },
+            {
+              "id": "fri-family-5",
+              "name": "Record employer outreach dates and statuses",
+              "completed": false
+            }
+          ]
+      }
+    ]
+  },
+  {
+    "day": "Saturday",
+    "tasks": [
+      {
+        "title": "Lectures",
+        "items": [
+          {
+            "id": "sat-lec-1",
+            "name": "Implement copy(List<? super T>, List<? extends T>)",
+            "completed": false
+          },
+          {
+            "id": "sat-lec-2",
+            "name": "Run multi-thread counter experiments",
+            "completed": false
+          },
+          {
+            "id": "sat-lec-3",
+            "name": "Test boundary conditions and thread counts",
+            "completed": false
+          },
+          {
+            "id": "sat-lec-4",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "sat-code-2",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "sat-sport-1",
+            "name": "Go to the gym",
+            "completed": false
+          },
+          {
+            "id": "sat-sport-2",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+            {
+              "id": "sat-family-1",
+              "name": "Check replies from hospitals and LinkedIn contacts",
+              "completed": false
+            },
+            {
+              "id": "sat-family-2",
+              "name": "Complete unfinished tasks from the week",
+              "completed": false
+            },
+            {
+              "id": "sat-family-3",
+              "name": "Find 5 additional clinics or relevant HR contacts if all tasks are completed",
+              "completed": false
+            }
+         ]
+      },
+      {
+        "title": "Acting",
+        "items": [
+          {
+            "id": "sat-acting-1",
+            "name": "Shoot video 1",
+            "completed": false
+          },
+          {
+            "id": "sat-acting-2",
+            "name": "Upload to youtube",
+            "completed": false
+          },
+          {
+            "id": "sat-acting-3",
+            "name": "Check out the comments",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Sunday",
+    "tasks": [
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "sun-sport-1",
+            "name": "Go to the gym",
+            "completed": false
+          },
+          {
+            "id": "sun-sport-2",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Household",
+        "items": [
+          {
+            "id": "sun-house-1",
+            "name": "Apply the lights to the balcony",
+            "completed": false
+          },
+          {
+            "id": "sun-house-2",
+            "name": "Buy bookshelf",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Review",
+        "items": [
+          {
+            "id": "sun-review-1",
+            "name": "Prepare next week tasks",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  }
+]
