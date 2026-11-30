@@ -27,37 +27,22 @@
             },
 			{
               "id": "mon-portal-1",
-              "name": "Evaluate Ceeve",
+              "name": "Portal 1",
               "completed": false
             },
             {
               "id": "mon-portal-2",
-              "name": "Evaluate EU-Startups Job Board",
+              "name": "Portal 2",
               "completed": false
             },
             {
               "id": "mon-portal-3",
-              "name": "Evaluate GermanTechJobs",
+              "name": "Portal 3",
               "completed": false
             },
             {
               "id": "mon-portal-4",
-              "name": "Evaluate Welcome to the Jungle",
-              "completed": false
-            }
-          ]
-      },
-	  {
-          "title": "CV Localization",
-          "items": [
-            {
-              "id": "mon-cv-1",
-              "name": "Online CV website into German: https://device999.github.io/CV/",
-              "completed": false
-            },
-            {
-              "id": "mon-cv-2",
-              "name": "Translate and adapt the CV PDF into German: https://device999.github.io/CV/assets/files/CV.pdf",
+              "name": "Portal 4",
               "completed": false
             }
           ]
@@ -77,27 +62,7 @@
         "items": [
           {
             "id": "mon-code-1",
-            "name": "DP -> Knapsack",
-            "completed": false
-          }
-        ]
-      },
-      {
-        "title": "SmartApply",
-        "items": [
-          {
-            "id": "mon-smart-apply-1",
-            "name": "Add into job portals new category doctors",
-            "completed": false
-          },
-		  {
-            "id": "mon-smart-apply-2",
-            "name": "Add into applications new doctors",
-            "completed": false
-          },
-          {
-            "id": "mon-smart-apply-3",
-            "name": "Rejected offers should not be shown more than 1 week",
+            "name": "DP -> Edit distance (high-level)",
             "completed": false
           }
         ]
