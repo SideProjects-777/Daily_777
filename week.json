@@ -531,6 +531,11 @@
       {
         "title": "Family Reunion",
 		"items": [
+		  {
+              "id": "sat-family-1",
+              "name": "Nizam homework",
+              "completed": false
+            },
             {
               "id": "sat-family-2",
               "name": "Complete unfinished tasks from the week",
