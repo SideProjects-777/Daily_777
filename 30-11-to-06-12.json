@@ -1,0 +1,608 @@
+[
+  {
+    "day": "Monday",
+    "tasks": [
+      {
+        "title": "Apply for Jobs",
+		"items": [
+			{
+              "id": "mon-job-1",
+              "name": "Search LinkedIn for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
+              "completed": true
+            },
+			{
+              "id": "mon-secondary-1",
+              "name": "Check Indeed for new relevant Java Backend and Full-stack vacancies",
+              "completed": true
+            },
+            {
+              "id": "mon-secondary-2",
+              "name": "Check EU Remote Jobs for new Europe-accessible vacancies",
+              "completed": true
+            },
+            {
+              "id": "mon-secondary-3",
+              "name": "Check Y Combinator — Work at a Startup for relevant European and US opportunities that accept applicants based in Germany",
+              "completed": true
+            },
+			{
+              "id": "mon-portal-1",
+              "name": "CareerBuilder",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-2",
+              "name": "Lemon",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-3",
+              "name": "Early Stage Startups",
+              "completed": true
+            },
+            {
+              "id": "mon-portal-4",
+              "name": "Portal 4",
+              "completed": false
+            }
+          ]
+      },
+      {
+        "title": "Lectures",
+        "items": [
+        {
+          "id": "mon-udm-1",
+          "name": "Listen to 1 hour lecture",
+          "completed": false
+        }
+      ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "mon-code-1",
+            "name": "DP -> Edit distance (high-level)",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "DiscoverDE",
+        "items": [
+          {
+            "id": "mon-de-1",
+            "name": "Fetch from Claude",
+            "completed": true
+          },
+		  {
+            "id": "mon-de-2",
+            "name": "Fix all the bugs",
+            "completed": false
+          },
+          {
+            "id": "mon-de-3",
+            "name": "Prepare for new release",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "mon-sport-1",
+            "name": "Heavy training",
+            "completed": true
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+            {
+              "id": "mon-family-1",
+              "name": "Create an LinkedIn message template for HR and recruiters",
+              "completed": true
+            },
+            {
+              "id": "mon-family-2",
+              "name": "Create an email template for hospitals and clinics",
+              "completed": true
+            },
+            {
+              "id": "mon-family-3",
+              "name": "Prepare a short professional candidate introduction",
+              "completed": true
+            },
+            {
+              "id": "mon-family-4",
+              "name": "Complete information for the first 5 clinics",
+              "completed": true
+            },
+            {
+              "id": "mon-family-5",
+              "name": "Verify CV and website links before sending applications",
+              "completed": true
+            }
+          ]
+      },
+	 {
+        "title": "Acting Courses",
+        "items": [
+          {
+            "id": "mon-acting-1",
+            "name": "Go through script 5-10 times",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "tasks": [
+      {
+        "title": "Acting Courses",
+        "items": [
+		  {
+            "id": "tue-acting-3",
+            "name": "What is showreel?",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-4",
+            "name": "Create temporal acting website",
+            "completed": true
+          },
+          {
+            "id": "tue-acting-5",
+            "name": "Create content planning and everything",
+            "completed": true
+          },
+		  {
+            "id": "tue-acting-1",
+            "name": "Background music part",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-2",
+            "name": "Go through script 5-10 times",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Apply for Jobs",
+        "items": [
+          {
+            "id": "tue-job-1",
+            "name": "Find 3 suitable projects in Berlin and save requirements, deadlines and contacts",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "tue-sport-1",
+            "name": "Boxing",
+            "completed": false
+          },
+          {
+            "id": "tue-sport-2",
+            "name": "Stairs 30 minutes",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "tasks": [
+      {
+        "title": "Apply for Jobs",
+		"items": [
+            {
+              "id": "wed-job-1",
+              "name": "Search ArbeitAgentur for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
+              "completed": true
+            },
+			{
+              "id": "wed-secondary-1",
+              "name": "Check Berlin Startup Jobs for relevant new vacancies",
+              "completed": true
+            },
+            {
+              "id": "wed-secondary-2",
+              "name": "Check DutchStartup.ai for new Java and Full-stack vacancies",
+              "completed": false
+            },
+            {
+              "id": "wed-secondary-3",
+              "name": "Check WeAreDevelopers for relevant Europe-based vacancies; skip roles with unsuitable location restrictions",
+              "completed": false
+            },
+			{
+              "id": "wed-portal-1",
+              "name": "Evaluate ICTerGezocht",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-2",
+              "name": "Evaluate ictjob.lu",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-3",
+              "name": "Evaluate Jobs.lu",
+              "completed": false
+            },
+            {
+              "id": "wed-portal-4",
+              "name": "Evaluate EURES",
+              "completed": true
+            }
+          ]
+      },
+      {
+        "title": "Lectures",
+        "items": [
+		{
+          "id": "wed-udm-1",
+          "name": "Listen to 1 hour lecture",
+          "completed": false
+        }
+        ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "wed-code-1",
+            "name": "DP -> Coin change",
+            "completed": true
+          }
+        ]
+      },
+	  {
+        "title": "Travel Wizard",
+        "items": [
+          {
+            "id": "wed-travel-1",
+            "name": "Get your guide integration website",
+            "completed": false
+          },
+          {
+            "id": "wed-travel-2",
+            "name": "Integrate into code",
+            "completed": false
+          },
+		  {
+            "id": "wed-travel-3",
+            "name": "Sort out the codes",
+            "completed": false
+          },
+		  {
+            "id": "wed-travel-4",
+            "name": "Travel Pack page",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "wed-sport-1",
+            "name": "Heavy training",
+            "completed": false
+          }
+        ]
+      },
+	{
+        "title": "Acting Courses",
+        "items": [
+          {
+            "id": "wed-acting-1",
+            "name": "Go through script 5-10 times",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+            {
+              "id": "wed-family-1",
+              "name": "Complete information for 5 additional clinics",
+              "completed": true
+            },
+            {
+              "id": "wed-family-2",
+              "name": "Find official websites and email addresses",
+              "completed": true
+            },
+            {
+              "id": "wed-family-3",
+              "name": "Find HR specialists and medical department managers on LinkedIn",
+              "completed": true
+            },
+            {
+              "id": "wed-family-4",
+              "name": "Check for endocrinologist and internal medicine vacancies",
+              "completed": false
+            },
+            {
+              "id": "wed-family-5",
+              "name": "Prioritize clinics based on mother's work preferences",
+              "completed": false
+            }
+          ]
+      }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "tasks": [
+      {
+        "title": "Acting Courses",
+        "items": [
+          {
+            "id": "thu-acting-1",
+            "name": "Prepare content for video 1",
+            "completed": false
+          },
+          {
+            "id": "thu-acting-2",
+            "name": "Prepare background for video 1",
+            "completed": false
+          },
+          {
+            "id": "thu-acting-3",
+            "name": "Do small shooting for video 1",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Apply for Jobs",
+        "items": [
+          {
+            "id": "thu-job-1",
+            "name": "Find 3 suitable projects in Berlin",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "thu-sport-1",
+            "name": "Boxing",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Friday",
+    "tasks": [
+      {
+        "title": "Apply for Jobs",
+			"items": [
+            {
+              "id": "fri-job-1",
+              "name": "Search StepStone for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
+              "completed": false
+            },
+			{
+              "id": "fri-secondary-1",
+              "name": "Check Moovijob for new relevant Luxembourg vacancies",
+              "completed": false
+            },
+            {
+              "id": "fri-secondary-2",
+              "name": "Check Freelapp for suitable Java or Backend assignments; verify that the contract model is acceptable",
+              "completed": false
+            },
+			{
+              "id": "fri-portal-1",
+              "name": "Evaluate Magnet.me",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-2",
+              "name": "Evaluate Matcha",
+              "completed": false
+            },
+            {
+              "id": "fri-portal-3",
+              "name": "Evaluate Tech Jobs Radar",
+              "completed": true
+            },
+            {
+              "id": "fri-portal-4",
+              "name": "Evaluate Interex",
+              "completed": false
+            }
+          ]
+
+      },
+      {
+        "title": "Lectures",
+        "items": [
+        {
+          "id": "fri-udm-1",
+          "name": "Listen to lecture",
+          "completed": false
+        }
+        ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "fri-code-1",
+            "name": "Maps -> Two-sum style problems",
+            "completed": true
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "fri-sport-1",
+            "name": "Heavy training",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+            {
+              "id": "fri-family-1",
+              "name": "Complete information for 5 additional clinics",
+              "completed": false
+            },
+            {
+              "id": "fri-family-2",
+              "name": "Select 5 priority employers from the clinic database",
+              "completed": false
+            },
+            {
+              "id": "fri-family-3",
+              "name": "Send at least 3 personalized emails to hospitals",
+              "completed": false
+            },
+            {
+              "id": "fri-family-4",
+              "name": "Send at least 2 personalized LinkedIn messages to HR or recruiters",
+              "completed": false
+            },
+            {
+              "id": "fri-family-5",
+              "name": "Record employer outreach dates and statuses",
+              "completed": false
+            }
+          ]
+      }
+    ]
+  },
+  {
+    "day": "Saturday",
+    "tasks": [
+      {
+        "title": "Lectures",
+        "items": [
+          {
+            "id": "sat-lect-1",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Coding Task",
+        "items": [
+          {
+            "id": "sat-code-1",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "sat-sport-2",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Family Reunion",
+		"items": [
+		  {
+              "id": "sat-family-1",
+              "name": "Nizam homework",
+              "completed": true
+            },
+            {
+              "id": "sat-family-2",
+              "name": "Complete unfinished tasks from the week",
+              "completed": false
+            }
+         ]
+      },
+      {
+        "title": "Acting",
+        "items": [
+          {
+            "id": "sat-acting-1",
+            "name": "Shoot video 1",
+            "completed": false
+          },
+          {
+            "id": "sat-acting-2",
+            "name": "Upload to youtube",
+            "completed": false
+          },
+          {
+            "id": "sat-acting-3",
+            "name": "Check out the comments",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": "Sunday",
+    "tasks": [
+      {
+        "title": "Sports",
+        "items": [
+          {
+            "id": "sun-sport-1",
+            "name": "Go to the gym",
+            "completed": false
+          },
+          {
+            "id": "sun-sport-2",
+            "name": "Complete leftovers",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Household",
+        "items": [
+          {
+            "id": "sun-house-1",
+            "name": "Apply the lights to the balcony",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Review",
+        "items": [
+          {
+            "id": "sun-review-1",
+            "name": "Prepare next week tasks",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  }
+]
