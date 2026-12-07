@@ -52,7 +52,7 @@
         "items": [
         {
           "id": "mon-udm-1",
-          "name": "Listen to 1 hour lecture",
+          "name": "Copilot lecture 1",
           "completed": false
         }
       ]
@@ -70,14 +70,14 @@
       {
         "title": "DiscoverDE",
         "items": [
-          {
+		  {
             "id": "mon-de-1",
-            "name": "Fetch from Claude",
+            "name": "Fix all the bugs",
             "completed": false
           },
 		  {
             "id": "mon-de-2",
-            "name": "Fix all the bugs",
+            "name": "Test the dev environment",
             "completed": false
           },
           {
@@ -102,27 +102,22 @@
 		"items": [
             {
               "id": "mon-family-1",
-              "name": "Create an LinkedIn message template for HR and recruiters",
-              "completed": false
-            },
-            {
-              "id": "mon-family-2",
-              "name": "Create an email template for hospitals and clinics",
-              "completed": false
-            },
-            {
-              "id": "mon-family-3",
-              "name": "Prepare a short professional candidate introduction",
-              "completed": false
-            },
-            {
-              "id": "mon-family-4",
               "name": "Complete information for the first 5 clinics",
               "completed": false
             },
             {
-              "id": "mon-family-5",
-              "name": "Verify CV and website links before sending applications",
+              "id": "mon-family-2",
+              "name": "Each clinic has to have at least 1 application",
+              "completed": false
+            },
+            {
+              "id": "mon-family-3",
+              "name": "5 clinics should have 2 applications",
+              "completed": false
+            },
+            {
+              "id": "mon-family-4",
+              "name": "Identify employers requiring a follow-up based on the date of the last contact",
               "completed": false
             }
           ]
@@ -146,21 +141,6 @@
         "title": "Acting Courses",
         "items": [
 		  {
-            "id": "tue-acting-3",
-            "name": "What is showreel?",
-            "completed": false
-          },
-          {
-            "id": "tue-acting-4",
-            "name": "Create temporal acting website",
-            "completed": false
-          },
-          {
-            "id": "tue-acting-5",
-            "name": "Create content planning and everything",
-            "completed": false
-          },
-		  {
             "id": "tue-acting-1",
             "name": "Background music part",
             "completed": false
@@ -168,6 +148,26 @@
           {
             "id": "tue-acting-2",
             "name": "Go through script 5-10 times",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-3",
+            "name": "Prepare audio for the script",
+            "completed": false
+          },
+          {
+            "id": "tue-acting-4",
+            "name": "Prepare location and the description of the shooting scene",
+            "completed": false
+          },
+        ]
+      },
+	   {
+        "title": "Acting Website",
+        "items": [
+          {
+            "id": "tue-web-1",
+            "name": "Find 3 suitable projects in Berlin and save requirements, deadlines and contacts",
             "completed": false
           }
         ]
@@ -227,22 +227,22 @@
             },
 			{
               "id": "wed-portal-1",
-              "name": "Evaluate ICTerGezocht",
+              "name": "Portal 1",
               "completed": false
             },
             {
               "id": "wed-portal-2",
-              "name": "Evaluate ictjob.lu",
+              "name": "Portal 2",
               "completed": false
             },
             {
               "id": "wed-portal-3",
-              "name": "Evaluate Jobs.lu",
+              "name": "Portal 3",
               "completed": false
             },
             {
               "id": "wed-portal-4",
-              "name": "Evaluate EURES",
+              "name": "Portal 4",
               "completed": false
             }
           ]
@@ -252,7 +252,7 @@
         "items": [
 		{
           "id": "wed-udm-1",
-          "name": "Listen to 1 hour lecture",
+          "name": "Claude lecture 2",
           "completed": false
         }
         ]
@@ -262,7 +262,22 @@
         "items": [
           {
             "id": "wed-code-1",
-            "name": "DP -> Coin change",
+            "name": "Mergesort",
+            "completed": false
+          },
+		  {
+            "id": "wed-code-2",
+            "name": "Junior Trees",
+            "completed": false
+          }
+        ]
+      },
+	  {
+        "title": "Smart Apply",
+        "items": [
+		  {
+            "id": "mon-smrt-1",
+            "name": "Evaluation for jobs",
             "completed": false
           }
         ]
@@ -315,31 +330,31 @@
       {
         "title": "Family Reunion",
 		"items": [
-            {
-              "id": "wed-family-1",
-              "name": "Complete information for 5 additional clinics",
-              "completed": false
-            },
-            {
-              "id": "wed-family-2",
-              "name": "Find official websites and email addresses",
-              "completed": false
-            },
-            {
-              "id": "wed-family-3",
-              "name": "Find HR specialists and medical department managers on LinkedIn",
-              "completed": false
-            },
-            {
-              "id": "wed-family-4",
-              "name": "Check for endocrinologist and internal medicine vacancies",
-              "completed": false
-            },
-            {
-              "id": "wed-family-5",
-              "name": "Prioritize clinics based on mother's work preferences",
-              "completed": false
-            }
+				{
+					"id": "wed-family-1",
+					"name": "Check Səhiyyə Nazirliyi and TƏBİB for new relevant medical vacancies",
+					"completed": false
+				  },
+				  {
+					"id": "wed-family-2",
+					"name": "Search HRX, AzVak and Jobsite.az for endocrinologist, therapist and internal medicine positions",
+					"completed": false
+				  },
+				  {
+					"id": "wed-family-3",
+					"name": "Review Boss.az and Glorri for additional relevant vacancies",
+					"completed": false
+				  },
+				  {
+					"id": "wed-family-4",
+					"name": "Select and apply to at least 2 suitable vacancies",
+					"completed": false
+				  },
+				  {
+					"id": "wed-family-5",
+					"name": "Record vacancy links, requirements, salary information and application statuses",
+					"completed": false
+				  }
           ]
       }
     ]
@@ -357,12 +372,12 @@
           },
           {
             "id": "thu-acting-2",
-            "name": "Prepare background for video 1",
+            "name": "Do small shooting for video 1",
             "completed": false
           },
-          {
+		  {
             "id": "thu-acting-3",
-            "name": "Do small shooting for video 1",
+            "name": "Prepare video number 2",
             "completed": false
           }
         ]
@@ -412,22 +427,22 @@
             },
 			{
               "id": "fri-portal-1",
-              "name": "Evaluate Magnet.me",
+              "name": "Portal 1",
               "completed": false
             },
             {
               "id": "fri-portal-2",
-              "name": "Evaluate Matcha",
+              "name": "Portal 2",
               "completed": false
             },
             {
               "id": "fri-portal-3",
-              "name": "Evaluate Tech Jobs Radar",
+              "name": "Portal 3",
               "completed": false
             },
             {
               "id": "fri-portal-4",
-              "name": "Evaluate Interex",
+              "name": "Portal 4",
               "completed": false
             }
           ]
@@ -448,7 +463,12 @@
         "items": [
           {
             "id": "fri-code-1",
-            "name": "Maps -> Two-sum style problems",
+            "name": "DP -> Factorial",
+            "completed": false
+          },
+		   {
+            "id": "fri-code-2",
+            "name": "Graphs -> Adjacency list",
             "completed": false
           }
         ]
