@@ -193,93 +193,140 @@ const DAYS_SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const DAY_ORDER  = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
 
 // ─── Schedule (work 07:30–16:30, gym after, then evening) ─────────────────────
+
 const WEEK = {
-  1:{theme:'Work · Training · Lecture · Coding · Family',slots:[
-    {s:[0,0],  e:[7,0],  label:'Sleep',               emoji:'🌙', color:'muted'},
-    {s:[7,0],  e:[8,0], label:'Morning routine',      emoji:'☕', color:'muted'},
-    {s:[8,0], e:[17,0],label:'Work',                 emoji:'💼', color:'work'},
-    {s:[17,0], e:[18, 0], label:'Lectures',    emoji:'🎧', color:'accent'},
-    {s:[18,0], e:[18,30], label:'Coding task',          emoji:'🖥️', color:'accent'},
-    {s:[18,30], e:[19,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[19,0], e:[20,30], label:'Heavy training',       emoji:'🏋️', color:'sport'},
-    {s:[20,30], e:[21,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[21,0], e:[22,0],label:'Apply for jobs',       emoji:'💻', color:'accent'},
-    {s:[22,0], e:[23,0],label:'Family reunion',       emoji:'👨‍👩‍👧', color:'accent'},
-    {s:[23,0],e:[24,0], label:'Sleep',                emoji:'🌙', color:'muted'},
-  ]},
-  2:{theme:'Work · Cardio · Boxing · Acting Courses',slots:[
-    {s:[0,0],  e:[7,0],  label:'Sleep',               emoji:'🌙', color:'muted'},
-    {s:[7,0],  e:[8,0], label:'Morning routine',      emoji:'☕', color:'muted'},
-    {s:[8,0], e:[17,0],label:'Work',                 emoji:'💼', color:'work'},
-    {s:[17,0], e:[18,30],label:'Apply for jobs',       emoji:'🎬', color:'accent'},
-    {s:[18,30], e:[19,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[19,0], e:[20,30], label:'Cardio',              emoji:'🏃', color:'sport'},
-    {s:[20,30], e:[21,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[21,30], e:[23,0], label:'Acting courses',       emoji:'🎬', color:'accent'},
-    {s:[23,0],e:[24,0], label:'Sleep',                emoji:'🌙', color:'muted'},
-  ]},
-  3:{theme:'Work · Training · Lecture · Coding',slots:[
-    {s:[0,0],  e:[7,0],  label:'Sleep',               emoji:'🌙', color:'muted'},
-    {s:[7,0],  e:[8,0], label:'Morning routine',      emoji:'☕', color:'muted'},
-    {s:[8,0], e:[17,0],label:'Work',                 emoji:'💼', color:'work'},
-    {s:[17,0], e:[18, 0], label:'Lectures',    emoji:'🎧', color:'accent'},
-    {s:[18,0], e:[18,30], label:'Coding task',          emoji:'🖥️', color:'accent'},
-    {s:[18,30], e:[19,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[19,0], e:[20,30], label:'Heavy training',       emoji:'🏋️', color:'sport'},
-    {s:[20,30], e:[21,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[21,0], e:[22,0],label:'Apply for jobs',       emoji:'💻', color:'accent'},
-    {s:[22,0], e:[23,0],label:'Family reunion',       emoji:'👨‍👩‍👧', color:'accent'},
-    {s:[23,0],e:[24,0], label:'Sleep',                emoji:'🌙', color:'muted'},
-  ]},
-  4:{theme:'Work · Cardio · Boxing · Acting Courses',slots:[
-    {s:[0,0],  e:[7,0],  label:'Sleep',               emoji:'🌙', color:'muted'},
-    {s:[7,0],  e:[8,0], label:'Morning routine',      emoji:'☕', color:'muted'},
-    {s:[8,0], e:[17,0],label:'Work',                 emoji:'💼', color:'work'},
-    {s:[17,0], e:[18,30],label:'Apply for jobs',       emoji:'🎬', color:'accent'},
-    {s:[18,30], e:[19,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[19,0], e:[20,30], label:'Cardio',              emoji:'🏃', color:'sport'},
-    {s:[20,30], e:[21,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[21,30], e:[23,0], label:'Acting courses',       emoji:'🎬', color:'accent'},
-    {s:[23,0],e:[24,0], label:'Sleep',                emoji:'🌙', color:'muted'},
-  ]},
-  5:{theme:'Work · Training · Lecture · Coding',slots:[
-    {s:[0,0],  e:[7,0],  label:'Sleep',               emoji:'🌙', color:'muted'},
-    {s:[7,0],  e:[8,0], label:'Morning routine',      emoji:'☕', color:'muted'},
-    {s:[8,0], e:[17,0],label:'Work',                 emoji:'💼', color:'work'},
-    {s:[17,0], e:[18, 0], label:'Lectures',    emoji:'🎧', color:'accent'},
-    {s:[18,0], e:[18,30], label:'Coding task',          emoji:'🖥️', color:'accent'},
-    {s:[18,30], e:[19,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[19,0], e:[20,30], label:'Heavy training',       emoji:'🏋️', color:'sport'},
-    {s:[20,30], e:[21,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[21,0], e:[22,0],label:'Apply for jobs',       emoji:'💻', color:'accent'},
-    {s:[22,0], e:[23,0],label:'Family reunion',       emoji:'👨‍👩‍👧', color:'accent'},
-    {s:[23,0],e:[24,0], label:'Sleep',                emoji:'🌙', color:'muted'},
-  ]},
-  6:{theme:'Leftovers: · Training · Acting · Lecture · Coding · Social · ',slots:[
-    {s:[0,0],  e:[8,0],  label:'Sleep',               emoji:'🌙', color:'muted'},
-    {s:[8,0],  e:[8,30], label:'Morning routine',      emoji:'☕', color:'muted'},
-    {s:[8,30], e:[9,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[9,0],  e:[11,0], label:'Training',       emoji:'🏋️', color:'sport'},
-    {s:[12,0], e:[14,0], label:'Acting',      emoji:'🎭', color:'accent'},
-    {s:[14,0], e:[15,0], label:'Lectures',    emoji:'🎧', color:'accent'},
-    {s:[15,0], e:[16,0], label:'Coding task',          emoji:'🖥️', color:'accent'},
-    {s:[16,0], e:[17,0], label:'Break',                emoji:'☕', color:'muted'},
-    {s:[17,0], e:[24,0], label:'Social life & rest',   emoji:'🤝', color:'muted'},
-  ]},
-  7:{theme:'Cycling · Household · Social · Weekly Review',slots:[
-    {s:[0,0],  e:[8,0],  label:'Sleep',               emoji:'🌙', color:'muted'},
-    {s:[8,0],  e:[8,30], label:'Morning routine',      emoji:'☕', color:'muted'},
-    {s:[8,30], e:[9,0], label:'Travel',          emoji:'🚌', color:'accent'},
-    {s:[9,0],  e:[11,0], label:'Training',       emoji:'🏋️', color:'sport'},
-    {s:[11,0], e:[12,0], label:'Rest & food',          emoji:'🍳', color:'muted'},
-    {s:[12,0], e:[14,0], label:'Household issues',     emoji:'🏠', color:''},
-    {s:[14,0], e:[17,0], label:'Break',                emoji:'☕', color:'muted'},
-    {s:[17,0], e:[21,0], label:'Social life & rest',   emoji:'🤝', color:'muted'},
-    {s:[21,0], e:[21,30],label:'Weekly Review',        emoji:'📊', color:'accent'},
-    {s:[21,30],e:[22,0], label:'Week planning',        emoji:'📋', color:'accent'},
-    {s:[22,0], e:[24,0], label:'Sleep',                emoji:'🌙', color:'muted'},
-  ]},
+  1: {
+    theme: 'Work · Heavy Training · Lecture · Coding · Family',
+    slots: [
+      {s:[0,0], e:[6,0], label:'Sleep', emoji:'🌙', color:'muted'},
+      {s:[6,0], e:[7,0], label:'Morning routine', emoji:'☕', color:'muted'},
+      {s:[7,0], e:[12,0], label:'Work', emoji:'💼', color:'work'},
+      {s:[12,0], e:[12,30], label:'Eat', emoji:'🥗', color:'accent'},
+      {s:[12,30], e:[13,0], label:'Travel Social', emoji:'🚌', color:'accent'},
+      {s:[13,0], e:[15,30], label:'Work', emoji:'🏢', color:'work'},
+      {s:[15,30], e:[16,0], label:'Travel Gym', emoji:'🚌', color:'accent'},
+      {s:[16,0], e:[18,0], label:'Training', emoji:'🏋️', color:'sport'},
+      {s:[18,0], e:[19,0], label:'Travel Home', emoji:'🏠', color:'accent'},
+      {s:[19,0], e:[20,0], label:'Lectures', emoji:'🎧', color:'accent'},
+      {s:[20,0], e:[21,30], label:'Coding task', emoji:'🖥️', color:'accent'},
+      {s:[21,30], e:[22,0], label:'Apply for jobs', emoji:'💻', color:'accent'},
+      {s:[22,0], e:[22,30], label:'Family reunion', emoji:'👨‍👩‍👧', color:'accent'},
+      {s:[22,30], e:[24,0], label:'Sleep', emoji:'🌙', color:'muted'},
+    ]
+  },
+
+  2: {
+    theme: 'Work · Acting Class · Job Applications',
+    slots: [
+      {s:[0,0], e:[6,0], label:'Sleep', emoji:'🌙', color:'muted'},
+      {s:[6,0], e:[7,0], label:'Morning routine', emoji:'☕', color:'muted'},
+      {s:[7,0], e:[16,0], label:'Work', emoji:'💼', color:'work'},
+      {s:[16,0], e:[17,30], label:'Scripts', emoji:'📜', color:'accent'},
+      {s:[17,30], e:[18,0], label:'Eat & preparation', emoji:'🥗', color:'muted'},
+      {s:[18,0], e:[19,0], label:'Travel to acting', emoji:'🚌', color:'accent'},
+      {s:[19,0], e:[21,0], label:'Acting class', emoji:'🎭', color:'accent'},
+      {s:[21,0], e:[22,0], label:'Travel home', emoji:'🚌', color:'accent'},
+      {s:[22,0], e:[23,0], label:'Recovery & evening routine', emoji:'🏠', color:'muted'},
+      {s:[23,0], e:[24,0], label:'Sleep', emoji:'🌙', color:'muted'},
+    ]
+  },
+
+  3: {
+    theme: 'Work · Acting Class · Recovery',
+    slots: [
+      {s:[0,0], e:[6,0], label:'Sleep', emoji:'🌙', color:'muted'},
+      {s:[6,0], e:[7,0], label:'Morning routine', emoji:'☕', color:'muted'},
+      {s:[7,0], e:[12,0], label:'Work', emoji:'💼', color:'work'},
+      {s:[12,0], e:[12,30], label:'Eat', emoji:'🥗', color:'accent'},
+      {s:[12,30], e:[13,0], label:'Travel Social', emoji:'🚌', color:'accent'},
+      {s:[13,0], e:[16,0], label:'Work', emoji:'🏢', color:'work'},
+      {s:[16,0], e:[17,30], label:'Coding task', emoji:'🖥️', color:'accent'},
+      {s:[17,30], e:[18,0], label:'Apply for jobs', emoji:'💻', color:'muted'},
+      {s:[18,0], e:[18,30], label:'Family reunion', emoji:'👨‍👩‍👧', color:'muted'},
+      {s:[18,30], e:[19,0], label:'Travel to acting', emoji:'🚌', color:'accent'},
+      {s:[19,0], e:[21,0], label:'Acting class', emoji:'🎭', color:'accent'},
+      {s:[21,0], e:[22,0], label:'Travel home', emoji:'🚌', color:'accent'},
+      {s:[22,0], e:[23,0], label:'Recovery & evening routine', emoji:'🏠', color:'muted'},
+      {s:[23,0], e:[24,0], label:'Sleep', emoji:'🌙', color:'muted'},
+    ]
+  },
+
+  4: {
+    theme: 'Work · Heavy Training · Acting Courses',
+    slots: [
+      {s:[0,0], e:[7,0], label:'Sleep', emoji:'🌙', color:'muted'},
+      {s:[7,0], e:[8,0], label:'Morning routine', emoji:'☕', color:'muted'},
+      {s:[8,0], e:[12,0], label:'Work', emoji:'💼', color:'work'},
+      {s:[12,0], e:[12,30], label:'Eat', emoji:'🥗', color:'accent'},
+      {s:[12,30], e:[13,0], label:'Travel Social', emoji:'🚌', color:'accent'},
+      {s:[13,0], e:[15,30], label:'Work', emoji:'🏢', color:'work'},
+      {s:[15,30], e:[16,0], label:'Travel Gym', emoji:'🚌', color:'accent'},
+      {s:[16,0], e:[18,0], label:'Training', emoji:'🏋️', color:'sport'},
+      {s:[18,0], e:[19,0], label:'Travel Home', emoji:'🏠', color:'accent'},
+      {s:[19,0], e:[22,0], label:'Scripts', emoji:'🎭', color:'accent'},
+      {s:[22,0], e:[23,0], label:'Apply for jobs', emoji:'🎬', color:'accent'},
+      {s:[23,0], e:[24,0], label:'Sleep', emoji:'🌙', color:'muted'},
+    ]
+  },
+
+  5: {
+    theme: 'Work · Cardio · Lecture · Coding',
+    slots: [
+      {s:[0,0], e:[6,0], label:'Sleep', emoji:'🌙', color:'muted'},
+      {s:[6,0], e:[7,0], label:'Morning routine', emoji:'☕', color:'muted'},
+      {s:[7,0], e:[12,0], label:'Work', emoji:'💼', color:'work'},
+      {s:[12,0], e:[12,30], label:'Eat', emoji:'🥗', color:'accent'},
+      {s:[12,30], e:[13,0], label:'Travel Social', emoji:'🚌', color:'accent'},
+      {s:[13,0], e:[15,30], label:'Work', emoji:'🏢', color:'work'},
+      {s:[15,30], e:[16,0], label:'Travel', emoji:'🚌', color:'accent'},
+      {s:[16,0], e:[18,0], label:'Cardio', emoji:'🏃', color:'sport'},
+      {s:[18,0], e:[19,0], label:'Travel', emoji:'🏠', color:'accent'},
+      {s:[19,0], e:[20,0], label:'Lectures', emoji:'🎧', color:'accent'},
+      {s:[20,0], e:[21,30], label:'Coding task', emoji:'🖥️', color:'accent'},
+      {s:[21,30], e:[22,0], label:'Apply for jobs', emoji:'💻', color:'accent'},
+      {s:[22,0], e:[22,30], label:'Family reunion', emoji:'👨‍👩‍👧', color:'accent'},
+      {s:[22,30], e:[24,0], label:'Sleep', emoji:'🌙', color:'muted'},
+    ]
+  },
+
+  6: {
+    theme: 'Acting Practice · Acting Class · Heavy Training',
+    slots: [
+      {s:[0,0], e:[8,0], label:'Sleep', emoji:'🌙', color:'muted'},
+      {s:[8,0], e:[8,30], label:'Morning routine', emoji:'☕', color:'muted'},
+      {s:[8,30], e:[12,0], label:'Free time & preparation', emoji:'☕', color:'muted'},
+      {s:[12,0], e:[14,0], label:'Acting practice', emoji:'🎭', color:'accent'},
+      {s:[14,0], e:[15,0], label:'Travel to acting', emoji:'🚌', color:'accent'},
+      {s:[15,0], e:[18,0], label:'Acting class', emoji:'🎭', color:'accent'},
+      {s:[18,0], e:[18,30], label:'Travel to gym', emoji:'🚌', color:'accent'},
+      {s:[18,30], e:[20,30], label:'Heavy training', emoji:'🏋️', color:'sport'},
+      {s:[20,30], e:[21,0], label:'Travel home', emoji:'🏠', color:'accent'},
+      {s:[21,0], e:[23,0], label:'Social life & recovery', emoji:'🤝', color:'muted'},
+      {s:[23,0], e:[24,0], label:'Sleep', emoji:'🌙', color:'muted'},
+    ]
+  },
+
+  7: {
+    theme: 'Cardio · Household · Leftovers · Social · Weekly Review',
+    slots: [
+      {s:[0,0], e:[8,0], label:'Sleep', emoji:'🌙', color:'muted'},
+      {s:[8,0], e:[8,30], label:'Morning routine', emoji:'☕', color:'muted'},
+      {s:[8,30], e:[9,0], label:'Travel to gym', emoji:'🚌', color:'accent'},
+      {s:[9,0], e:[11,0], label:'Cardio', emoji:'🏃', color:'sport'},
+      {s:[11,0], e:[11,30], label:'Travel home', emoji:'🏠', color:'accent'},
+      {s:[11,30], e:[12,30], label:'Rest & food', emoji:'🍳', color:'muted'},
+      {s:[12,30], e:[13,0], label:'Coding leftovers (if needed)', emoji:'🖥️', color:'accent'},
+      {s:[13,0], e:[13,30], label:'Lecture leftovers (if needed)', emoji:'🎧', color:'accent'},
+      {s:[13,30], e:[14,0], label:'Job applications (if needed)', emoji:'💻', color:'accent'},
+      {s:[14,0], e:[14,30], label:'Household leftovers (if needed)', emoji:'🏠', color:'accent'},
+      {s:[14,30], e:[21,0], label:'Social life & rest', emoji:'🤝', color:'muted'},
+      {s:[21,0], e:[21,30], label:'Weekly Review', emoji:'📊', color:'accent'},
+      {s:[21,30], e:[22,0], label:'Week planning', emoji:'📋', color:'accent'},
+      {s:[22,0], e:[24,0], label:'Sleep', emoji:'🌙', color:'muted'},
+    ]
+  },
 };
+
 
 // ─── State ────────────────────────────────────────────────────────────────────
 const STORE_KEY = 'planner_todos_v3';
