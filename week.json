@@ -39,11 +39,6 @@
               "id": "mon-portal-3",
               "name": "Portal 3",
               "completed": false
-            },
-            {
-              "id": "mon-portal-4",
-              "name": "Portal 4",
-              "completed": false
             }
           ]
       },
@@ -68,21 +63,36 @@
         ]
       },
       {
-        "title": "DiscoverDE",
+        "title": "Travel Wizard",
         "items": [
 		  {
             "id": "mon-de-1",
-            "name": "Fix all the bugs",
+            "name": "Travel pack",
             "completed": false
           },
 		  {
             "id": "mon-de-2",
-            "name": "Test the dev environment",
+            "name": "Try again with ads",
             "completed": false
           },
           {
             "id": "mon-de-3",
-            "name": "Prepare for new release",
+            "name": "Marketing",
+            "completed": false
+          }
+        ]
+      },
+	  {
+        "title": "Daily Planner",
+        "items": [
+		  {
+            "id": "mon-daily-1",
+            "name": "Move json files to different folder",
+            "completed": false
+          },
+		  {
+            "id": "mon-daily-2",
+            "name": "HTML file showing progress of the tasks",
             "completed": false
           }
         ]
@@ -114,11 +124,6 @@
               "id": "mon-family-3",
               "name": "5 clinics should have 2 applications",
               "completed": false
-            },
-            {
-              "id": "mon-family-4",
-              "name": "Identify employers requiring a follow-up based on the date of the last contact",
-              "completed": false
             }
           ]
       },
@@ -140,24 +145,24 @@
       {
         "title": "Acting Courses",
         "items": [
-		  {
-            "id": "tue-acting-1",
-            "name": "Background music part",
-            "completed": false
-          },
           {
-            "id": "tue-acting-2",
+            "id": "tue-acting-1",
             "name": "Go through script 5-10 times",
             "completed": false
           },
           {
-            "id": "tue-acting-3",
-            "name": "Prepare audio for the script",
+            "id": "tue-acting-2",
+            "name": "Prepare audio for the theatrical script",
             "completed": false
           },
           {
-            "id": "tue-acting-4",
+            "id": "tue-acting-3",
             "name": "Prepare location and the description of the shooting scene",
+            "completed": false
+          },
+		  {
+            "id": "tue-acting-4",
+            "name": "Find the second script",
             "completed": false
           }
         ]
@@ -166,8 +171,23 @@
         "title": "Acting Website",
         "items": [
           {
-            "id": "tue-web-1",
-            "name": "Find 3 suitable projects in Berlin and save requirements, deadlines and contacts",
+            "id": "tue-website-1",
+            "name": "Extras add to the site",
+            "completed": false
+          },
+		  {
+            "id": "tue-website-2",
+            "name": "Remove the titles from the page",
+            "completed": false
+          },
+		  {
+            "id": "tue-website-3",
+            "name": "TODO -> Some feature more",
+            "completed": false
+          },
+		  {
+            "id": "tue-website-4",
+            "name": "TODO -> Some feature more",
             "completed": false
           }
         ]
@@ -187,12 +207,7 @@
         "items": [
           {
             "id": "tue-sport-1",
-            "name": "Boxing",
-            "completed": false
-          },
-          {
-            "id": "tue-sport-2",
-            "name": "Stairs 30 minutes",
+            "name": "Cardio",
             "completed": false
           }
         ]
@@ -239,11 +254,6 @@
               "id": "wed-portal-3",
               "name": "Portal 3",
               "completed": false
-            },
-            {
-              "id": "wed-portal-4",
-              "name": "Portal 4",
-              "completed": false
             }
           ]
       },
@@ -262,22 +272,22 @@
         "items": [
           {
             "id": "wed-code-1",
-            "name": "Mergesort",
+            "name": "Maps -> Counting",
             "completed": false
           },
 		  {
             "id": "wed-code-2",
-            "name": "Junior Trees",
+            "name": "Maps -> Frequency maps",
             "completed": false
           }
         ]
       },
 	  {
-        "title": "Smart Apply",
+        "title": "DiscoverDE",
         "items": [
 		  {
-            "id": "mon-smrt-1",
-            "name": "Evaluation for jobs",
+            "id": "wed-de-1",
+            "name": "If works -> Sellbird",
             "completed": false
           }
         ]
@@ -302,7 +312,7 @@
           },
 		  {
             "id": "wed-travel-4",
-            "name": "Travel Pack page",
+            "name": "Sellbird",
             "completed": false
           }
         ]
@@ -439,11 +449,6 @@
               "id": "fri-portal-3",
               "name": "Portal 3",
               "completed": false
-            },
-            {
-              "id": "fri-portal-4",
-              "name": "Portal 4",
-              "completed": false
             }
           ]
 
@@ -463,7 +468,7 @@
         "items": [
           {
             "id": "fri-code-1",
-            "name": "DP -> Factorial",
+            "name": "DP -> Tree traversal",
             "completed": false
           },
 		   {
@@ -551,11 +556,6 @@
       {
         "title": "Family Reunion",
 		"items": [
-		  {
-              "id": "sat-family-1",
-              "name": "Nizam homework",
-              "completed": false
-            },
             {
               "id": "sat-family-2",
               "name": "Complete unfinished tasks from the week",
@@ -609,6 +609,16 @@
           {
             "id": "sun-house-1",
             "name": "Apply the lights to the balcony",
+            "completed": false
+          },
+		  {
+            "id": "sun-house-2",
+            "name": "Buy Tree",
+            "completed": false
+          },
+		  {
+            "id": "sun-house-3",
+            "name": "Decorate Tree",
             "completed": false
           }
         ]
