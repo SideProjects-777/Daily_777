@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backups</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#0a0a0f; --surface:#111118; --border:#1e1e2e; --text:#e8e8f0;
+    --muted:#4a4a6a; --accent:#c8ff00; --accent3:#7b61ff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:'DM Mono',monospace;min-height:100vh;overflow-x:hidden;}
+  body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:1000;opacity:.35;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");}
+  .container{max-width:960px;margin:0 auto;padding:40px 24px;}
+
+  .header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid var(--border);}
+  .logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,9vw,76px);letter-spacing:.05em;line-height:.9;}
+  .logo span{color:var(--accent);}
+  .back{font-size:11px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--border);padding-bottom:2px;}
+  .back:hover{color:var(--accent);border-color:var(--accent);}
+
+  .divider{height:1px;background:var(--border);margin:26px 0;}
+  .section-title{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .empty{color:var(--muted);font-size:12px;letter-spacing:.08em;padding:8px 0;}
+
+  /* File list */
+  .file-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:9px;}
+  .file-btn{background:var(--surface);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.06em;text-align:left;padding:14px 16px;cursor:pointer;transition:border-color .2s,color .2s;}
+  .file-btn:hover{border-color:var(--muted);}
+  .file-btn.active{border-color:var(--accent);color:var(--accent);}
+
+  /* Summary */
+  .stats-bar{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px;}
+  .stat-pill{background:var(--surface);border:1px solid var(--border);padding:6px 14px;}
+  .stat-pill-label{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);}
+  .stat-pill-value{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.05em;color:var(--accent);}
+  .stat-pill-value.warn{color:#ff9f43;}
+  .progress-wrap{height:3px;background:var(--border);margin-bottom:20px;overflow:hidden;}
+  .progress-bar{height:100%;background:var(--accent);box-shadow:0 0 8px var(--accent);}
+
+  /* Task rows (read-only) */
+  .task-row{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent3);padding:16px 20px;margin-bottom:8px;display:flex;align-items:flex-start;gap:24px;flex-wrap:wrap;animation:fadeUp .35s ease;}
+  .task-row.general-row{border-left-color:#ff9f43;}
+  .task-meta{min-width:140px;flex-shrink:0;}
+  .task-day{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.06em;color:var(--muted);line-height:1;}
+  .task-row.general-row .task-day{color:#ff9f43;}
+  .task-slot{font-size:9px;color:var(--accent3);letter-spacing:.14em;text-transform:uppercase;margin-top:3px;}
+  .task-row.general-row .task-slot{color:#ff9f43;}
+  .task-count{font-size:9px;color:var(--muted);margin-top:6px;letter-spacing:.06em;}
+  .task-items{flex:1;display:flex;flex-direction:column;}
+
+  .todo-item{display:flex;align-items:flex-start;gap:10px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.03);}
+  .todo-item:last-child{border-bottom:none;}
+  .todo-check{width:16px;height:16px;border:1px solid var(--muted);border-radius:3px;flex-shrink:0;margin-top:1px;display:flex;align-items:center;justify-content:center;}
+  .todo-item.done .todo-check{background:var(--accent);border-color:var(--accent);}
+  .todo-item.done .todo-check::after{content:'✓';font-size:10px;color:#000;}
+  .todo-text{font-size:12px;letter-spacing:.04em;line-height:1.5;}
+  .todo-item.done .todo-text{color:var(--muted);text-decoration:line-through;}
+
+  .footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-size:10px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  @media(max-width:680px){
+    .header{flex-direction:column;align-items:flex-start;gap:12px;}
+    .task-row{flex-direction:column;gap:10px;}
+    .task-meta{min-width:unset;}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="logo">BACKUP<br><span>HISTORY</span></div>
+    <a class="back" href="./index.html">← Planner</a>
+  </header>
+
+  <div class="section-title">Backup files</div>
+  <div class="file-list" id="file-list"><div class="empty">Loading...</div></div>
+
+  <div id="detail" style="display:none">
+    <div class="divider"></div>
+    <div class="section-title" id="detail-title"></div>
+    <div class="stats-bar">
+      <div class="stat-pill"><div class="stat-pill-label">Done</div><div class="stat-pill-value" id="s-done">–</div></div>
+      <div class="stat-pill"><div class="stat-pill-label">Not done</div><div class="stat-pill-value warn" id="s-left">–</div></div>
+      <div class="stat-pill"><div class="stat-pill-label">Completion</div><div class="stat-pill-value" id="s-pct">–</div></div>
+    </div>
+    <div class="progress-wrap"><div class="progress-bar" id="s-bar" style="width:0%"></div></div>
+    <div id="detail-list"></div>
+  </div>
+
+  <footer class="footer">Read-only view · backup/*.json</footer>
+</div>
+
+<script>
+const BACKUP_DIR = 'backup';
+
+// ── List files: backup/manifest.json first, then GitHub API fallback ─────────
+async function listFiles() {
+  // 1) manifest: ["2026-12-14.json", ...]  (works anywhere)
+  try {
+    const res = await fetch(`./${BACKUP_DIR}/manifest.json`, {cache:'no-store'});
+    if (res.ok) {
+      const m = await res.json();
+      return m.map(x => typeof x === 'string' ? x : x.name).filter(Boolean);
+    }
+  } catch(e) {}
+
+  // 2) GitHub API (auto-detects owner/repo from the github.io URL)
+  try {
+    const host = location.hostname;
+    if (host.endsWith('github.io')) {
+      const owner = host.split('.')[0];
+      const seg = location.pathname.split('/')[1];
+      const repo = seg && !seg.endsWith('.html') ? seg : host;
+      const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${BACKUP_DIR}`);
+      if (res.ok) {
+        const items = await res.json();
+        return items.map(i => i.name);
+      }
+    }
+  } catch(e) {}
+  return [];
+}
+
+function isBackup(name) { return name.endsWith('.json') && name !== 'manifest.json'; }
+
+// ── Render ───────────────────────────────────────────────────────────────────
+function itemHTML(i) {
+  return `<div class="todo-item${i.completed ? ' done' : ''}">
+    <div class="todo-check"></div><span class="todo-text">${i.name}</span></div>`;
+}
+
+function rowHTML(day, title, items) {
+  const done = items.filter(i => i.completed).length;
+  const pct = items.length ? Math.round(done / items.length * 100) : 0;
+  return `<div class="task-row${day === 'General' ? ' general-row' : ''}">
+    <div class="task-meta">
+      <div class="task-day">${day}</div>
+      <div class="task-slot">${title}</div>
+      <div class="task-count">${done}/${items.length} · ${pct}%</div>
+    </div>
+    <div class="task-items">${items.map(itemHTML).join('')}</div>
+  </div>`;
+}
+
+function render(data) {
+  let rows = [], done = 0, total = 0;
+
+  if (Array.isArray(data)) {
+    // same structure as todos.json
+    data.forEach(d => (d.tasks || []).forEach(t => {
+      const items = t.items || [];
+      if (!items.length) return;
+      items.forEach(i => { total++; if (i.completed) done++; });
+      rows.push(rowHTML(d.day, t.title, items));
+    }));
+  } else if (data && typeof data === 'object') {
+    // flat { id: true/false } map
+    const items = Object.entries(data).map(([k, v]) => ({name: k, completed: !!v}));
+    items.forEach(i => { total++; if (i.completed) done++; });
+    if (items.length) rows.push(rowHTML('Backup', 'Tasks', items));
+  }
+
+  const pct = total ? Math.round(done / total * 100) : 0;
+  document.getElementById('s-done').textContent = `${done}/${total}`;
+  document.getElementById('s-left').textContent = total - done;
+  document.getElementById('s-pct').textContent = pct + '%';
+  document.getElementById('s-bar').style.width = pct + '%';
+  document.getElementById('detail-list').innerHTML = rows.join('') || '<div class="empty">No tasks in this file.</div>';
+}
+
+async function openFile(name) {
+  document.querySelectorAll('.file-btn').forEach(b => b.classList.toggle('active', b.dataset.name === name));
+  document.getElementById('detail').style.display = 'block';
+  document.getElementById('detail-title').textContent = name;
+  document.getElementById('detail-list').innerHTML = '<div class="empty">Loading...</div>';
+  try {
+    const res = await fetch(`./${BACKUP_DIR}/${encodeURIComponent(name)}`, {cache:'no-store'});
+    if (!res.ok) throw new Error(res.status);
+    render(await res.json());
+    history.replaceState(null, '', `?file=${encodeURIComponent(name)}`);
+  } catch(e) {
+    document.getElementById('detail-list').innerHTML = '<div class="empty">Could not load this file.</div>';
+  }
+}
+
+(async function init() {
+  const files = (await listFiles()).filter(isBackup).sort().reverse();
+  const list = document.getElementById('file-list');
+  if (!files.length) {
+    list.innerHTML = `<div class="empty">No backup files found. Add a <b>${BACKUP_DIR}/manifest.json</b> with a list of file names, e.g. ["2026-12-14.json"].</div>`;
+    return;
+  }
+  list.innerHTML = files.map(f =>
+    `<button class="file-btn" data-name="${f}" onclick="openFile('${f}')">${f.replace(/\.json$/, '')}</button>`
+  ).join('');
+  const wanted = new URLSearchParams(location.search).get('file');
+  if (wanted && files.includes(wanted)) openFile(wanted);
+})();
+</script>
+</body>
+</html>
