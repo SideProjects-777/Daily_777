@@ -123,7 +123,7 @@
             {
               "id": "mon-family-3",
               "name": "5 clinics should have 2 applications",
-              "completed": false
+              "completed": true
             }
           ]
       },
