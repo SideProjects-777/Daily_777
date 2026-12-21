@@ -4,60 +4,60 @@
     "tasks": [
       {
         "title": "Apply for Jobs",
-		"items": [
-			{
-              "id": "mon-job-1",
-              "name": "Search LinkedIn for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
-              "completed": false
-            },
-			{
-              "id": "mon-secondary-1",
-              "name": "Check Indeed for new relevant Java Backend and Full-stack vacancies",
-              "completed": false
-            },
-            {
-              "id": "mon-secondary-2",
-              "name": "Check EU Remote Jobs for new Europe-accessible vacancies",
-              "completed": false
-            },
-            {
-              "id": "mon-secondary-3",
-              "name": "Check Y Combinator — Work at a Startup for relevant European and US opportunities that accept applicants based in Germany",
-              "completed": false
-            },
-			{
-              "id": "mon-portal-1",
-              "name": "Portal 1",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-2",
-              "name": "Portal 2",
-              "completed": false
-            },
-            {
-              "id": "mon-portal-3",
-              "name": "Portal 3",
-              "completed": false
-            }
-          ]
+        "items": [
+          {
+            "id": "mon-job-1",
+            "name": "Primary Job - LinkedIn",
+            "completed": false
+          },
+          {
+            "id": "mon-secondary-1",
+            "name": "Secondary Job - Latest Used",
+            "completed": false
+          },
+          {
+            "id": "mon-secondary-2",
+            "name": "Secondary Job - Latest Used",
+            "completed": false
+          },
+          {
+            "id": "mon-portal-1",
+            "name": "Portal 1",
+            "completed": false
+          },
+          {
+            "id": "mon-portal-2",
+            "name": "Portal 2",
+            "completed": false
+          },
+          {
+            "id": "mon-portal-3",
+            "name": "Portal 3",
+            "completed": false
+          },
+          {
+            "id": "mon-portal-4",
+            "name": "Portal 4",
+            "completed": false
+          }
+        ]
       },
       {
         "title": "Lectures",
         "items": [
-        {
-          "id": "mon-udm-1",
-          "name": "Copilot lecture 1",
-          "completed": false
-        }
-      ]
+          {
+            "id": "mon-udm-1",
+            "name": "Copilot lecture 1",
+            "completed": false
+          }
+        ]
       },
       {
         "title": "Coding Task",
         "items": [
           {
             "id": "mon-code-1",
-            "name": "DP -> Edit distance (high-level)",
+            "name": "Greedy -> Simple greedy patterns",
             "completed": false
           }
         ]
@@ -65,34 +65,29 @@
       {
         "title": "Travel Wizard",
         "items": [
-		  {
-            "id": "mon-de-1",
-            "name": "Travel pack",
-            "completed": false
-          },
-		  {
-            "id": "mon-de-2",
-            "name": "Try again with ads",
+          {
+            "id": "mon-wiz-1",
+            "name": "Test new version",
             "completed": false
           },
           {
-            "id": "mon-de-3",
+            "id": "mon-wiz-2",
+            "name": "Solve api codes security",
+            "completed": false
+          },
+          {
+            "id": "mon-wiz-3",
             "name": "Marketing",
             "completed": false
           }
         ]
       },
-	  {
+      {
         "title": "Daily Planner",
         "items": [
-		  {
+          {
             "id": "mon-daily-1",
-            "name": "Move json files to different folder",
-            "completed": false
-          },
-		  {
-            "id": "mon-daily-2",
-            "name": "HTML file showing progress of the tasks",
+            "name": "Add overview into index page",
             "completed": false
           }
         ]
@@ -109,25 +104,25 @@
       },
       {
         "title": "Family Reunion",
-		"items": [
-            {
-              "id": "mon-family-1",
-              "name": "Complete information for the first 5 clinics",
-              "completed": false
-            },
-            {
-              "id": "mon-family-2",
-              "name": "Each clinic has to have at least 1 application",
-              "completed": false
-            },
-            {
-              "id": "mon-family-3",
-              "name": "5 clinics should have 2 applications",
-              "completed": false
-            }
-          ]
+        "items": [
+          {
+            "id": "mon-family-1",
+            "name": "5 clinics should have 2 applications",
+            "completed": false
+          },
+          {
+            "id": "mon-family-2",
+            "name": "Checkout the jobs boards",
+            "completed": false
+          },
+          {
+            "id": "mon-family-3",
+            "name": "Popularity plan",
+            "completed": false
+          }
+        ]
       },
-	 {
+      {
         "title": "Acting Courses",
         "items": [
           {
@@ -143,51 +138,36 @@
     "day": "Tuesday",
     "tasks": [
       {
-        "title": "Acting Courses",
+        "title": "Project Bear",
         "items": [
           {
-            "id": "tue-acting-1",
+            "id": "tue-Bear-1",
             "name": "Go through script 5-10 times",
             "completed": false
           },
           {
-            "id": "tue-acting-2",
-            "name": "Prepare audio for the theatrical script",
+            "id": "tue-Bear-2",
+            "name": "Read the second script",
             "completed": false
           },
           {
-            "id": "tue-acting-3",
-            "name": "Prepare location and the description of the shooting scene",
+            "id": "tue-Bear-3",
+            "name": "Define the physocological profile",
             "completed": false
           },
-		  {
-            "id": "tue-acting-4",
-            "name": "Find the second script",
+          {
+            "id": "tue-Bear-4",
+            "name": "Prepare audio for the second theatrical script",
             "completed": false
           }
         ]
       },
-	   {
-        "title": "Acting Website",
+      {
+        "title": "Project Robert",
         "items": [
           {
-            "id": "tue-website-1",
-            "name": "Extras add to the site",
-            "completed": false
-          },
-		  {
-            "id": "tue-website-2",
-            "name": "Remove the titles from the page",
-            "completed": false
-          },
-		  {
-            "id": "tue-website-3",
-            "name": "TODO -> Some feature more",
-            "completed": false
-          },
-		  {
-            "id": "tue-website-4",
-            "name": "TODO -> Some feature more",
+            "id": "tue-robert-1",
+            "name": "Go through script 5-10",
             "completed": false
           }
         ]
@@ -197,7 +177,12 @@
         "items": [
           {
             "id": "tue-job-1",
-            "name": "Find 3 suitable projects in Berlin and save requirements, deadlines and contacts",
+            "name": "Discord",
+            "completed": false
+          },
+          {
+            "id": "tue-job-2",
+            "name": "Telegram",
             "completed": false
           }
         ]
@@ -219,52 +204,52 @@
     "tasks": [
       {
         "title": "Apply for Jobs",
-		"items": [
-            {
-              "id": "wed-job-1",
-              "name": "Search ArbeitAgentur for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
-              "completed": false
-            },
-			{
-              "id": "wed-secondary-1",
-              "name": "Check Berlin Startup Jobs for relevant new vacancies",
-              "completed": false
-            },
-            {
-              "id": "wed-secondary-2",
-              "name": "Check DutchStartup.ai for new Java and Full-stack vacancies",
-              "completed": false
-            },
-            {
-              "id": "wed-secondary-3",
-              "name": "Check WeAreDevelopers for relevant Europe-based vacancies; skip roles with unsuitable location restrictions",
-              "completed": false
-            },
-			{
-              "id": "wed-portal-1",
-              "name": "Portal 1",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-2",
-              "name": "Portal 2",
-              "completed": false
-            },
-            {
-              "id": "wed-portal-3",
-              "name": "Portal 3",
-              "completed": false
-            }
-          ]
+        "items": [
+          {
+            "id": "wed-job-1",
+            "name": "Primary Job - ArbeitAgentur",
+            "completed": false
+          },
+          {
+            "id": "wed-secondary-1",
+            "name": "Secondary Job - Latest Used",
+            "completed": false
+          },
+          {
+            "id": "wed-secondary-2",
+            "name": "Secondary Job - Latest Used",
+            "completed": false
+          },
+          {
+            "id": "wed-portal-1",
+            "name": "Portal 1",
+            "completed": false
+          },
+          {
+            "id": "wed-portal-2",
+            "name": "Portal 2",
+            "completed": false
+          },
+          {
+            "id": "wed-portal-3",
+            "name": "Portal 3",
+            "completed": false
+          },
+          {
+            "id": "wed-portal-4",
+            "name": "Portal 4",
+            "completed": false
+          }
+        ]
       },
       {
         "title": "Lectures",
         "items": [
-		{
-          "id": "wed-udm-1",
-          "name": "Claude lecture 2",
-          "completed": false
-        }
+          {
+            "id": "wed-udm-1",
+            "name": "Claude lecture 2",
+            "completed": false
+          }
         ]
       },
       {
@@ -272,47 +257,42 @@
         "items": [
           {
             "id": "wed-code-1",
-            "name": "Maps -> Counting",
+            "name": "Tree -> Pre Order",
             "completed": false
           },
-		  {
+          {
             "id": "wed-code-2",
-            "name": "Maps -> Frequency maps",
+            "name": "Tree -> In order",
             "completed": false
           }
         ]
       },
-	  {
-        "title": "DiscoverDE",
+      {
+        "title": "Marketing bot",
         "items": [
-		  {
-            "id": "wed-de-1",
-            "name": "If works -> Sellbird",
+          {
+            "id": "wed-marketing-1",
+            "name": "Read about marketing bot which can created",
             "completed": false
           }
         ]
       },
-	  {
-        "title": "Travel Wizard",
+      {
+        "title": "Smart Apply",
         "items": [
           {
-            "id": "wed-travel-1",
-            "name": "Get your guide integration website",
+            "id": "wed-Smart-1",
+            "name": "New feature questions with answers",
             "completed": false
           },
           {
-            "id": "wed-travel-2",
-            "name": "Integrate into code",
+            "id": "wed-Smart-2",
+            "name": "Counter for applied jobs date wise",
             "completed": false
           },
-		  {
-            "id": "wed-travel-3",
-            "name": "Sort out the codes",
-            "completed": false
-          },
-		  {
-            "id": "wed-travel-4",
-            "name": "Sellbird",
+          {
+            "id": "wed-Smart-3",
+            "name": "In applied positions - Tech stack as tags",
             "completed": false
           }
         ]
@@ -327,7 +307,7 @@
           }
         ]
       },
-	{
+      {
         "title": "Acting Courses",
         "items": [
           {
@@ -339,33 +319,23 @@
       },
       {
         "title": "Family Reunion",
-		"items": [
-				{
-					"id": "wed-family-1",
-					"name": "Check Səhiyyə Nazirliyi and TƏBİB for new relevant medical vacancies",
-					"completed": false
-				  },
-				  {
-					"id": "wed-family-2",
-					"name": "Search HRX, AzVak and Jobsite.az for endocrinologist, therapist and internal medicine positions",
-					"completed": false
-				  },
-				  {
-					"id": "wed-family-3",
-					"name": "Review Boss.az and Glorri for additional relevant vacancies",
-					"completed": false
-				  },
-				  {
-					"id": "wed-family-4",
-					"name": "Select and apply to at least 2 suitable vacancies",
-					"completed": false
-				  },
-				  {
-					"id": "wed-family-5",
-					"name": "Record vacancy links, requirements, salary information and application statuses",
-					"completed": false
-				  }
-          ]
+        "items": [
+          {
+            "id": "wed-family-1",
+            "name": "Find 5 more new clinics",
+            "completed": false
+          },
+          {
+            "id": "wed-family-2",
+            "name": "Checkout the linkedin friends and sent requests",
+            "completed": false
+          },
+          {
+            "id": "wed-family-3",
+            "name": "5 more clinics with 2 application",
+            "completed": false
+          }
+        ]
       }
     ]
   },
@@ -385,7 +355,7 @@
             "name": "Do small shooting for video 1",
             "completed": false
           },
-		  {
+          {
             "id": "thu-acting-3",
             "name": "Prepare video number 2",
             "completed": false
@@ -393,11 +363,21 @@
         ]
       },
       {
-        "title": "Apply for Jobs",
+        "title": "Project Robert",
         "items": [
           {
-            "id": "thu-job-1",
-            "name": "Find 3 suitable projects in Berlin",
+            "id": "thu-robert-1",
+            "name": "Go through script 5-10",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Project Bear",
+        "items": [
+          {
+            "id": "thu-bear-1",
+            "name": "Go through script 5-10",
             "completed": false
           }
         ]
@@ -419,48 +399,52 @@
     "tasks": [
       {
         "title": "Apply for Jobs",
-			"items": [
-            {
-              "id": "fri-job-1",
-              "name": "Search StepStone for new Java Backend and Java Full-stack vacancies; apply to suitable positions",
-              "completed": false
-            },
-			{
-              "id": "fri-secondary-1",
-              "name": "Check Moovijob for new relevant Luxembourg vacancies",
-              "completed": false
-            },
-            {
-              "id": "fri-secondary-2",
-              "name": "Check Freelapp for suitable Java or Backend assignments; verify that the contract model is acceptable",
-              "completed": false
-            },
-			{
-              "id": "fri-portal-1",
-              "name": "Portal 1",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-2",
-              "name": "Portal 2",
-              "completed": false
-            },
-            {
-              "id": "fri-portal-3",
-              "name": "Portal 3",
-              "completed": false
-            }
-          ]
-
+        "items": [
+          {
+            "id": "fri-job-1",
+            "name": "Primary Job - StepStone",
+            "completed": false
+          },
+          {
+            "id": "fri-secondary-1",
+            "name": "Secondary Job - Latest Used",
+            "completed": false
+          },
+          {
+            "id": "fri-secondary-2",
+            "name": "Secondary Job - Latest Used",
+            "completed": false
+          },
+          {
+            "id": "fri-portal-1",
+            "name": "Portal 1",
+            "completed": false
+          },
+          {
+            "id": "fri-portal-2",
+            "name": "Portal 2",
+            "completed": false
+          },
+          {
+            "id": "fri-portal-3",
+            "name": "Portal 3",
+            "completed": false
+          },
+          {
+            "id": "fri-portal-4",
+            "name": "Portal 4",
+            "completed": false
+          }
+        ]
       },
       {
         "title": "Lectures",
         "items": [
-        {
-          "id": "fri-udm-1",
-          "name": "Listen to lecture",
-          "completed": false
-        }
+          {
+            "id": "fri-udm-1",
+            "name": "Listen to lecture",
+            "completed": false
+          }
         ]
       },
       {
@@ -471,7 +455,7 @@
             "name": "DP -> Tree traversal",
             "completed": false
           },
-		   {
+          {
             "id": "fri-code-2",
             "name": "Graphs -> Adjacency list",
             "completed": false
@@ -487,36 +471,6 @@
             "completed": false
           }
         ]
-      },
-      {
-        "title": "Family Reunion",
-		"items": [
-            {
-              "id": "fri-family-1",
-              "name": "Complete information for 5 additional clinics",
-              "completed": false
-            },
-            {
-              "id": "fri-family-2",
-              "name": "Select 5 priority employers from the clinic database",
-              "completed": false
-            },
-            {
-              "id": "fri-family-3",
-              "name": "Send at least 3 personalized emails to hospitals",
-              "completed": false
-            },
-            {
-              "id": "fri-family-4",
-              "name": "Send at least 2 personalized LinkedIn messages to HR or recruiters",
-              "completed": false
-            },
-            {
-              "id": "fri-family-5",
-              "name": "Record employer outreach dates and statuses",
-              "completed": false
-            }
-          ]
       }
     ]
   },
@@ -555,13 +509,13 @@
       },
       {
         "title": "Family Reunion",
-		"items": [
-            {
-              "id": "sat-family-2",
-              "name": "Complete unfinished tasks from the week",
-              "completed": false
-            }
-         ]
+        "items": [
+          {
+            "id": "sat-family-2",
+            "name": "Complete unfinished tasks from the week",
+            "completed": false
+          }
+        ]
       },
       {
         "title": "Acting",
@@ -611,14 +565,14 @@
             "name": "Apply the lights to the balcony",
             "completed": false
           },
-		  {
+          {
             "id": "sun-house-2",
-            "name": "Buy Tree",
+            "name": "Attach the clock",
             "completed": false
           },
-		  {
+          {
             "id": "sun-house-3",
-            "name": "Decorate Tree",
+            "name": "Poster A",
             "completed": false
           }
         ]
